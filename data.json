@@ -1,12 +1,12 @@
 {
- "generated": 1795892356,
- "snapshotAt": 1795892352,
+ "generated": 1795938436,
+ "snapshotAt": 1795938431,
  "guild": "Issues with Tissues",
  "addonVersion": "1.4.3",
  "roster": [
   {
    "name": "Pork Likeorc",
-   "level": 48,
+   "level": 49,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Officer",
@@ -26,7 +26,7 @@
   },
   {
    "name": "Wongo Wongo",
-   "level": 55,
+   "level": 56,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Officer",
@@ -51,12 +51,12 @@
    "classFile": "SHAMAN",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Kazo Pets",
-   "level": 55,
+   "level": 56,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Veteran",
@@ -76,7 +76,7 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 40,
+   "level": 41,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
@@ -106,7 +106,7 @@
   },
   {
    "name": "Affe Avtändning",
-   "level": 57,
+   "level": 58,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Member",
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 38,
+   "level": 39,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -226,7 +226,7 @@
   },
   {
    "name": "Holygraphic Death",
-   "level": 30,
+   "level": 32,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -236,7 +236,7 @@
   },
   {
    "name": "Hunter Heman",
-   "level": 54,
+   "level": 55,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Member",
@@ -246,7 +246,7 @@
   },
   {
    "name": "Lumaen Starweaver",
-   "level": 37,
+   "level": 38,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
@@ -261,7 +261,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 19,
+   "days": 20,
    "main": null
   },
   {
@@ -306,7 +306,7 @@
   },
   {
    "name": "Oily Starweaver",
-   "level": 37,
+   "level": 38,
    "class": "Shaman",
    "classFile": "SHAMAN",
    "rank": "Member",
@@ -316,7 +316,7 @@
   },
   {
    "name": "Pickled Unyen",
-   "level": 44,
+   "level": 45,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -361,7 +361,7 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 15,
+   "days": 16,
    "main": null
   },
   {
@@ -381,7 +381,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 6,
+   "days": 7,
    "main": null
   },
   {
@@ -421,7 +421,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Viking Oil"
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -461,12 +461,12 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 42,
+   "level": 43,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -491,7 +491,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -511,12 +511,12 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
    "name": "Ojiisan Lonewolf",
-   "level": 30,
+   "level": 31,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -531,7 +531,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Vatic Cane"
   },
   {
@@ -541,7 +541,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -551,7 +551,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Vatic Cane"
   },
   {
@@ -589,13 +589,13 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 830,
-   "mobs": 14834
+   "hk": 884,
+   "mobs": 15173
   },
   {
    "name": "Pork Likeorc",
    "hk": 317,
-   "mobs": 9182
+   "mobs": 10021
   },
   {
    "name": "Ahyon Totempåle",
@@ -609,13 +609,13 @@
   },
   {
    "name": "Wongo Wongo",
-   "hk": 109,
-   "mobs": 11290
+   "hk": 115,
+   "mobs": 11469
   },
   {
    "name": "Kazo Pets",
-   "hk": 70,
-   "mobs": 7877
+   "hk": 71,
+   "mobs": 7948
   },
   {
    "name": "Farseer Tedd",
@@ -625,27 +625,27 @@
   {
    "name": "Scvotwo Treant",
    "hk": 53,
-   "mobs": 4793
+   "mobs": 5127
+  },
+  {
+   "name": "Vatic Cane",
+   "hk": 48,
+   "mobs": 7460
   },
   {
    "name": "Serenia Malcador",
    "hk": 45,
-   "mobs": 10081
-  },
-  {
-   "name": "Vatic Cane",
-   "hk": 42,
-   "mobs": 7435
+   "mobs": 10172
   },
   {
    "name": "Large Joseph",
-   "hk": 22,
-   "mobs": 10111
+   "hk": 28,
+   "mobs": 10223
   },
   {
    "name": "Oily Starweaver",
-   "hk": 6,
-   "mobs": 5163
+   "hk": 7,
+   "mobs": 5511
   },
   {
    "name": "Big Oily",
@@ -729,14 +729,14 @@
   }
  ],
  "totals": {
-  "hk": 1969,
-  "mobs": 123350,
+  "hk": 2043,
+  "mobs": 125688,
   "chars": 28
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 830,
-  "mobs": 14834
+  "hk": 884,
+  "mobs": 15173
  },
  "crafting": [
   {
@@ -760,7 +760,7 @@
     },
     {
      "name": "Serenia Malcador",
-     "rank": 232,
+     "rank": 234,
      "max": 300,
      "recipes": 93
     },
@@ -768,7 +768,7 @@
      "name": "Large Joseph",
      "rank": 225,
      "max": 225,
-     "recipes": 56
+     "recipes": 57
     },
     {
      "name": "Viking Oil",
