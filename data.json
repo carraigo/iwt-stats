@@ -1,6 +1,6 @@
 {
- "generated": 1795938436,
- "snapshotAt": 1795938431,
+ "generated": 1795959227,
+ "snapshotAt": 1795959220,
  "guild": "Issues with Tissues",
  "addonVersion": "1.4.3",
  "roster": [
@@ -36,7 +36,7 @@
   },
   {
    "name": "Aders War",
-   "level": 53,
+   "level": 54,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Veteran",
@@ -51,12 +51,12 @@
    "classFile": "SHAMAN",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
    "name": "Kazo Pets",
-   "level": 56,
+   "level": 57,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Veteran",
@@ -71,7 +71,7 @@
    "classFile": "SHAMAN",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 9,
+   "days": 0,
    "main": null
   },
   {
@@ -121,12 +121,12 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Big Baylife",
-   "level": 59,
+   "level": 60,
    "class": "Rogue",
    "classFile": "ROGUE",
    "rank": "Member",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -191,7 +191,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -211,7 +211,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 8,
+   "days": 9,
    "main": "Large Joseph"
   },
   {
@@ -236,7 +236,7 @@
   },
   {
    "name": "Hunter Heman",
-   "level": 55,
+   "level": 56,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Member",
@@ -271,7 +271,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 15,
+   "days": 16,
    "main": null
   },
   {
@@ -336,7 +336,7 @@
   },
   {
    "name": "Rhozak Warbreaker",
-   "level": 31,
+   "level": 32,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Member",
@@ -386,7 +386,7 @@
   },
   {
    "name": "Viking Oil",
-   "level": 24,
+   "level": 25,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -431,7 +431,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -466,7 +466,7 @@
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 43,
+   "level": 44,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -525,6 +525,16 @@
    "main": null
   },
   {
+   "name": "Senila Solveig",
+   "level": 10,
+   "class": "Priest",
+   "classFile": "PRIEST",
+   "rank": "Initiate",
+   "rankIndex": 4,
+   "days": 0,
+   "main": null
+  },
+  {
    "name": "Skelli Tony",
    "level": 7,
    "class": "Rogue",
@@ -576,7 +586,7 @@
   },
   {
    "name": "Large Joseph",
-   "level": 48,
+   "level": 49,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Guild Master",
@@ -585,12 +595,12 @@
    "main": null
   }
  ],
- "players": 49,
+ "players": 50,
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 884,
-   "mobs": 15173
+   "hk": 1093,
+   "mobs": 15430
   },
   {
    "name": "Pork Likeorc",
@@ -600,7 +610,7 @@
   {
    "name": "Ahyon Totempåle",
    "hk": 238,
-   "mobs": 16734
+   "mobs": 17180
   },
   {
    "name": "Zervi Grimveil",
@@ -614,8 +624,8 @@
   },
   {
    "name": "Kazo Pets",
-   "hk": 71,
-   "mobs": 7948
+   "hk": 79,
+   "mobs": 8138
   },
   {
    "name": "Farseer Tedd",
@@ -630,17 +640,22 @@
   {
    "name": "Vatic Cane",
    "hk": 48,
-   "mobs": 7460
+   "mobs": 7478
   },
   {
    "name": "Serenia Malcador",
    "hk": 45,
-   "mobs": 10172
+   "mobs": 10315
   },
   {
    "name": "Large Joseph",
    "hk": 28,
-   "mobs": 10223
+   "mobs": 10554
+  },
+  {
+   "name": "Oil Winterborne",
+   "hk": 14,
+   "mobs": 2952
   },
   {
    "name": "Oily Starweaver",
@@ -725,27 +740,39 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 1632
+   "mobs": 1770
   }
  ],
  "totals": {
-  "hk": 2043,
-  "mobs": 125688,
-  "chars": 28
+  "hk": 2274,
+  "mobs": 130163,
+  "chars": 29
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 884,
-  "mobs": 15173
+  "hk": 1093,
+  "mobs": 15430
  },
  "crafting": [
   {
    "profession": "Alchemy",
    "crafters": [
     {
+     "name": "Free Melly",
+     "rank": 225,
+     "max": 300,
+     "recipes": 11
+    },
+    {
      "name": "Hoofstomp Sunstrider",
      "rank": 150,
      "max": 150
+    },
+    {
+     "name": "Oil Winterborne",
+     "rank": 150,
+     "max": 150,
+     "recipes": 9
     }
    ]
   },
@@ -753,16 +780,10 @@
    "profession": "Blacksmithing",
    "crafters": [
     {
-     "name": "Free Melly",
-     "rank": 235,
-     "max": 300,
-     "recipes": 55
-    },
-    {
      "name": "Serenia Malcador",
-     "rank": 234,
+     "rank": 240,
      "max": 300,
-     "recipes": 93
+     "recipes": 96
     },
     {
      "name": "Large Joseph",
@@ -775,6 +796,12 @@
      "rank": 111,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Free Melly",
+     "rank": null,
+     "max": null,
+     "recipes": 56
     }
    ]
   },
@@ -783,7 +810,7 @@
    "crafters": [
     {
      "name": "Vatic Cane",
-     "rank": 211,
+     "rank": 225,
      "max": 225,
      "recipes": 54
     },
@@ -798,6 +825,12 @@
      "rank": 150,
      "max": 150,
      "recipes": 12
+    },
+    {
+     "name": "Oil Winterborne",
+     "rank": 7,
+     "max": 75,
+     "recipes": 5
     }
    ]
   },
@@ -806,7 +839,7 @@
    "crafters": [
     {
      "name": "Pork Likeorc",
-     "rank": 270,
+     "rank": 271,
      "max": 300,
      "recipes": 49
     },
@@ -828,16 +861,16 @@
    "profession": "Leatherworking",
    "crafters": [
     {
+     "name": "Ahyon Totempåle",
+     "rank": 273,
+     "max": 300,
+     "recipes": 101
+    },
+    {
      "name": "Kazo Pets",
      "rank": 263,
      "max": 300,
      "recipes": 93
-    },
-    {
-     "name": "Ahyon Totempåle",
-     "rank": 260,
-     "max": 300,
-     "recipes": 100
     },
     {
      "name": "Scvotwo Treant",
@@ -847,7 +880,7 @@
     },
     {
      "name": "Oily Starweaver",
-     "rank": 133,
+     "rank": 150,
      "max": 150,
      "recipes": 24
     },
@@ -885,6 +918,12 @@
      "rank": 150,
      "max": 150,
      "recipes": 55
+    },
+    {
+     "name": "Free Melly",
+     "rank": null,
+     "max": null,
+     "recipes": 14
     }
    ]
   }
