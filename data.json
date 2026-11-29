@@ -1,6 +1,6 @@
 {
- "generated": 1795877836,
- "snapshotAt": 1795877832,
+ "generated": 1795892356,
+ "snapshotAt": 1795892352,
  "guild": "Issues with Tissues",
  "addonVersion": "1.4.3",
  "roster": [
@@ -71,7 +71,7 @@
    "classFile": "SHAMAN",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -181,7 +181,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 19,
+   "days": 20,
    "main": null
   },
   {
@@ -236,7 +236,7 @@
   },
   {
    "name": "Hunter Heman",
-   "level": 53,
+   "level": 54,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Member",
@@ -246,12 +246,12 @@
   },
   {
    "name": "Lumaen Starweaver",
-   "level": 36,
+   "level": 37,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 5,
+   "days": 0,
    "main": null
   },
   {
@@ -306,7 +306,7 @@
   },
   {
    "name": "Oily Starweaver",
-   "level": 36,
+   "level": 37,
    "class": "Shaman",
    "classFile": "SHAMAN",
    "rank": "Member",
@@ -341,7 +341,7 @@
    "classFile": "WARRIOR",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 5,
+   "days": 0,
    "main": null
   },
   {
@@ -371,7 +371,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
@@ -406,7 +406,7 @@
   },
   {
    "name": "Aders Droid",
-   "level": 21,
+   "level": 23,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Initiate",
@@ -521,7 +521,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 0,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -589,8 +589,8 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 829,
-   "mobs": 14539
+   "hk": 830,
+   "mobs": 14834
   },
   {
    "name": "Pork Likeorc",
@@ -610,7 +610,7 @@
   {
    "name": "Wongo Wongo",
    "hk": 109,
-   "mobs": 11251
+   "mobs": 11290
   },
   {
    "name": "Kazo Pets",
@@ -630,7 +630,7 @@
   {
    "name": "Serenia Malcador",
    "hk": 45,
-   "mobs": 10063
+   "mobs": 10081
   },
   {
    "name": "Vatic Cane",
@@ -640,12 +640,12 @@
   {
    "name": "Large Joseph",
    "hk": 22,
-   "mobs": 9985
+   "mobs": 10111
   },
   {
    "name": "Oily Starweaver",
    "hk": 6,
-   "mobs": 4904
+   "mobs": 5163
   },
   {
    "name": "Big Oily",
@@ -725,18 +725,18 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 1584
+   "mobs": 1632
   }
  ],
  "totals": {
-  "hk": 1968,
-  "mobs": 122565,
+  "hk": 1969,
+  "mobs": 123350,
   "chars": 28
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 829,
-  "mobs": 14539
+  "hk": 830,
+  "mobs": 14834
  },
  "crafting": [
   {
@@ -808,7 +808,7 @@
      "name": "Pork Likeorc",
      "rank": 270,
      "max": 300,
-     "recipes": 48
+     "recipes": 49
     },
     {
      "name": "Sorin Lupercal",
@@ -847,9 +847,9 @@
     },
     {
      "name": "Oily Starweaver",
-     "rank": 125,
+     "rank": 133,
      "max": 150,
-     "recipes": 21
+     "recipes": 24
     },
     {
      "name": "Farseer Tedd",
@@ -884,7 +884,7 @@
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
-     "recipes": 43
+     "recipes": 55
     }
    ]
   }
