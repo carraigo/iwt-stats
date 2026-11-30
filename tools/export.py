@@ -199,6 +199,20 @@ def live(db, name):
     return {str(k): r for k, r in recs.items() if isinstance(r, dict) and not r.get("deleted")}
 
 
+WEEK = 7 * 86400
+RESET_OFFSET = 6 * 86400 + 7 * 3600  # Wednesday 07:00 UTC, as seconds into a week from 1 Jan 1970 (a Thursday)
+
+
+def next_reset(now):
+    """The next weekly reset after `now` (same rule as the addon's Kills.ResetAt fallback)."""
+    now = int(now)
+    return now - (now - RESET_OFFSET) % WEEK + WEEK
+
+
+def current_week(now):
+    return next_reset(now) // WEEK
+
+
 def build(db):
     snap = db.get("snapshot") or {}
     members = {m["name"]: m for m in snap.get("members") or [] if isinstance(m, dict) and m.get("name")}
@@ -214,6 +228,27 @@ def build(db):
         if m and in_guild(who):
             kills.append({"name": who, "hk": int(m.group(1)), "mobs": int(m.group(2))})
     kills.sort(key=lambda k: (-k["hk"], k["name"]))
+
+    # Tissue Issuer of the Week: honourable kills since the weekly reset ("hk;mobs;s;week;gain",
+    # addon 1.4.0+). The week number is the addon's: Wednesday 07:00 UTC resets, counted in weeks.
+    week = current_week(snap.get("at") or time.time())
+    weekly = []
+    for who, r in live(db, "kills").items():
+        p = (r.get("data") or "").split(";")
+        if len(p) >= 5 and p[3].isdigit() and p[4].isdigit() and int(p[3]) == week and int(p[4]) > 0 and in_guild(who):
+            weekly.append({"name": who, "gain": int(p[4])})
+    weekly.sort(key=lambda k: (-k["gain"], k["name"]))
+    # Past winners as this PC saw them (addon 1.5.0: IwTDB.weekWinners; 1.4: weekBest only).
+    winners = db.get("weekWinners")
+    if isinstance(winners, dict):  # a Lua list read back as a dict keyed 1, 2, ...
+        winners = [winners[k] for k in sorted(winners, key=lambda k: int(k))]
+    if not isinstance(winners, list):
+        winners = [b for b in (db.get("weekBest"), db.get("lastWeekBest")) if isinstance(b, dict)]
+    past = sorted(({"week": int(b["week"]), "name": b["who"], "gain": int(b.get("gain") or 0)}
+                   for b in winners if isinstance(b, dict) and isinstance(b.get("week"), (int, float))
+                   and b.get("who") and b["week"] < week), key=lambda b: -b["week"])
+    past = [dict(p, weeksAgo=week - p["week"]) for p in past[:4]]
+    last_week = next(({"name": p["name"], "gain": p["gain"]} for p in past if p["weeksAgo"] == 1), None)
 
     # Professions and recipes
     profs = {}
@@ -301,6 +336,7 @@ def build(db):
         "kills": kills,
         "totals": {"hk": sum(k["hk"] for k in kills), "mobs": sum(k["mobs"] for k in kills), "chars": len(kills)},
         "eliteSoldier": kills[0] if kills and kills[0]["hk"] > 0 else None,
+        "week": {"resetAt": next_reset(snap.get("at") or time.time()), "top": weekly[:10], "count": len(weekly), "lastWeek": last_week, "past": past},
         "crafting": crafting,
         "polls": polls,
         "donations": goal,
