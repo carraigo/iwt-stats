@@ -1,6 +1,6 @@
 {
- "generated": 1796024649,
- "snapshotAt": 1795982024,
+ "generated": 1796025401,
+ "snapshotAt": 1796025392,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -26,7 +26,7 @@
   },
   {
    "name": "Wongo Wongo",
-   "level": 56,
+   "level": 57,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Officer",
@@ -36,7 +36,7 @@
   },
   {
    "name": "Aders War",
-   "level": 54,
+   "level": 55,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Veteran",
@@ -96,7 +96,7 @@
   },
   {
    "name": "Torsten Tourettes",
-   "level": 57,
+   "level": 58,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Veteran",
@@ -106,7 +106,7 @@
   },
   {
    "name": "Affe Avtändning",
-   "level": 59,
+   "level": 60,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Member",
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": "Vatic Cane"
   },
   {
@@ -231,12 +231,12 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Hunter Heman",
-   "level": 57,
+   "level": 58,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Member",
@@ -316,7 +316,7 @@
   },
   {
    "name": "Oily Starweaver",
-   "level": 39,
+   "level": 40,
    "class": "Shaman",
    "classFile": "SHAMAN",
    "rank": "Member",
@@ -371,7 +371,7 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 16,
+   "days": 17,
    "main": null
   },
   {
@@ -391,7 +391,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 7,
+   "days": 8,
    "main": null
   },
   {
@@ -431,7 +431,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Viking Oil"
   },
   {
@@ -471,7 +471,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
@@ -521,12 +521,12 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
    "name": "Ojiisan Lonewolf",
-   "level": 31,
+   "level": 32,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -551,7 +551,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Vatic Cane"
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": "Vatic Cane"
   },
   {
@@ -586,7 +586,7 @@
   },
   {
    "name": "Who Ha",
-   "level": 19,
+   "level": 20,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -991,23 +991,7 @@
    ]
   }
  ],
- "polls": [
-  {
-   "question": "Are you a master baiter?",
-   "closes": 1796022539,
-   "open": false,
-   "answers": [
-    {
-     "text": "Yes",
-     "votes": 4
-    },
-    {
-     "text": "No",
-     "votes": 2
-    }
-   ]
-  }
- ],
+ "polls": [],
  "donations": {
   "title": "Guild Bank",
   "target": 1000000,
