@@ -1,6 +1,6 @@
 {
- "generated": 1796091448,
- "snapshotAt": 1796091440,
+ "generated": 1796110862,
+ "snapshotAt": 1796110857,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -461,7 +461,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
@@ -601,12 +601,12 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Large Joseph",
-   "level": 50,
+   "level": 51,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Guild Master",
@@ -670,7 +670,7 @@
   {
    "name": "Large Joseph",
    "hk": 34,
-   "mobs": 11015
+   "mobs": 11112
   },
   {
    "name": "Oil Winterborne",
@@ -745,7 +745,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 247
+   "mobs": 285
   },
   {
    "name": "Nightcrowler Felfury",
@@ -775,7 +775,7 @@
  ],
  "totals": {
   "hk": 2833,
-  "mobs": 138466,
+  "mobs": 138601,
   "chars": 31
  },
  "eliteSoldier": {
@@ -922,14 +922,14 @@
      "recipes": 49
     },
     {
-     "name": "Sorin Lupercal",
+     "name": "Clane Stocious",
      "rank": 150,
      "max": 150,
      "recipes": 17
     },
     {
-     "name": "Clane Stocious",
-     "rank": 140,
+     "name": "Sorin Lupercal",
+     "rank": 150,
      "max": 150,
      "recipes": 17
     }
@@ -963,16 +963,16 @@
      "recipes": 24
     },
     {
+     "name": "Blitz Craig",
+     "rank": 99,
+     "max": 150,
+     "recipes": 31
+    },
+    {
      "name": "Farseer Tedd",
      "rank": 95,
      "max": 150,
      "recipes": 23
-    },
-    {
-     "name": "Blitz Craig",
-     "rank": 61,
-     "max": 150,
-     "recipes": 26
     },
     {
      "name": "Skelli Tony",
