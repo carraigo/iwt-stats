@@ -1,6 +1,6 @@
 {
- "generated": 1796110862,
- "snapshotAt": 1796110857,
+ "generated": 1796125373,
+ "snapshotAt": 1796125364,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 41,
+   "level": 42,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 10,
+   "days": 11,
    "main": null
   },
   {
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": "Vatic Cane"
   },
   {
@@ -396,7 +396,7 @@
   },
   {
    "name": "Viking Oil",
-   "level": 26,
+   "level": 27,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -471,7 +471,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -511,12 +511,12 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
    "name": "Magia Musculorum",
-   "level": 10,
+   "level": 13,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -624,8 +624,8 @@
   },
   {
    "name": "Pork Likeorc",
-   "hk": 843,
-   "mobs": 10614
+   "hk": 967,
+   "mobs": 10744
   },
   {
    "name": "Ahyon Totempåle",
@@ -655,7 +655,7 @@
   {
    "name": "Vatic Cane",
    "hk": 56,
-   "mobs": 8052
+   "mobs": 8080
   },
   {
    "name": "Scvotwo Treant",
@@ -664,8 +664,8 @@
   },
   {
    "name": "Serenia Malcador",
-   "hk": 48,
-   "mobs": 10899
+   "hk": 51,
+   "mobs": 11062
   },
   {
    "name": "Large Joseph",
@@ -745,7 +745,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 285
+   "mobs": 406
   },
   {
    "name": "Nightcrowler Felfury",
@@ -770,12 +770,12 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 1888
+   "mobs": 1924
   }
  ],
  "totals": {
-  "hk": 2833,
-  "mobs": 138601,
+  "hk": 2960,
+  "mobs": 139079,
   "chars": 31
  },
  "eliteSoldier": {
@@ -787,12 +787,12 @@
   "resetAt": 1796194800,
   "top": [
    {
-    "name": "Free Melly",
-    "gain": 643
+    "name": "Pork Likeorc",
+    "gain": 668
    },
    {
-    "name": "Pork Likeorc",
-    "gain": 544
+    "name": "Free Melly",
+    "gain": 643
    },
    {
     "name": "Kazo Pets",
@@ -808,7 +808,7 @@
    },
    {
     "name": "Serenia Malcador",
-    "gain": 11
+    "gain": 14
    },
    {
     "name": "Zervi Grimveil",
@@ -859,9 +859,9 @@
    "crafters": [
     {
      "name": "Serenia Malcador",
-     "rank": 253,
+     "rank": 254,
      "max": 300,
-     "recipes": 97
+     "recipes": 0
     },
     {
      "name": "Large Joseph",
@@ -940,9 +940,9 @@
    "crafters": [
     {
      "name": "Ahyon Totempåle",
-     "rank": 282,
+     "rank": 300,
      "max": 300,
-     "recipes": 101
+     "recipes": 0
     },
     {
      "name": "Kazo Pets",
