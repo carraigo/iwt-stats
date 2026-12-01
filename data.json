@@ -1,6 +1,6 @@
 {
- "generated": 1796075185,
- "snapshotAt": 1796075180,
+ "generated": 1796091448,
+ "snapshotAt": 1796091440,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -16,7 +16,7 @@
   },
   {
    "name": "Vatic Cane",
-   "level": 46,
+   "level": 47,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Officer",
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": "Vatic Cane"
   },
   {
@@ -231,12 +231,12 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
    "name": "Hunter Heman",
-   "level": 58,
+   "level": 59,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Member",
@@ -351,12 +351,12 @@
    "classFile": "WARRIOR",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Rockspetard Apocalypse",
-   "level": 39,
+   "level": 40,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -411,7 +411,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -431,7 +431,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": "Viking Oil"
   },
   {
@@ -481,7 +481,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": null
   },
   {
@@ -531,7 +531,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": null
   },
   {
@@ -541,7 +541,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Vatic Cane"
   },
   {
@@ -581,7 +581,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": "Vatic Cane"
   },
   {
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 0,
    "main": null
   },
   {
@@ -653,24 +653,24 @@
    "mobs": 10771
   },
   {
+   "name": "Vatic Cane",
+   "hk": 56,
+   "mobs": 8052
+  },
+  {
    "name": "Scvotwo Treant",
    "hk": 53,
    "mobs": 5127
   },
   {
-   "name": "Vatic Cane",
-   "hk": 52,
-   "mobs": 7778
-  },
-  {
    "name": "Serenia Malcador",
-   "hk": 47,
-   "mobs": 10789
+   "hk": 48,
+   "mobs": 10899
   },
   {
    "name": "Large Joseph",
-   "hk": 32,
-   "mobs": 10744
+   "hk": 34,
+   "mobs": 11015
   },
   {
    "name": "Oil Winterborne",
@@ -774,8 +774,8 @@
   }
  ],
  "totals": {
-  "hk": 2826,
-  "mobs": 137811,
+  "hk": 2833,
+  "mobs": 138466,
   "chars": 31
  },
  "eliteSoldier": {
@@ -799,16 +799,16 @@
     "gain": 18
    },
    {
+    "name": "Large Joseph",
+    "gain": 16
+   },
+   {
     "name": "Wongo Wongo",
     "gain": 16
    },
    {
-    "name": "Large Joseph",
-    "gain": 14
-   },
-   {
     "name": "Serenia Malcador",
-    "gain": 10
+    "gain": 11
    },
    {
     "name": "Zervi Grimveil",
