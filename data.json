@@ -1,6 +1,6 @@
 {
- "generated": 1796052780,
- "snapshotAt": 1796052772,
+ "generated": 1796075185,
+ "snapshotAt": 1796075180,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -26,7 +26,7 @@
   },
   {
    "name": "Wongo Wongo",
-   "level": 58,
+   "level": 59,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Officer",
@@ -36,7 +36,7 @@
   },
   {
    "name": "Aders War",
-   "level": 55,
+   "level": 56,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Veteran",
@@ -56,7 +56,7 @@
   },
   {
    "name": "Kazo Pets",
-   "level": 57,
+   "level": 58,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Veteran",
@@ -81,12 +81,12 @@
    "classFile": "DRUID",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
    "name": "Serenia Malcador",
-   "level": 57,
+   "level": 58,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Veteran",
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 40,
+   "level": 41,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -166,7 +166,7 @@
   },
   {
    "name": "Drakir Felmaw",
-   "level": 51,
+   "level": 52,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
@@ -181,7 +181,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 21,
+   "days": 22,
    "main": null
   },
   {
@@ -211,7 +211,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 10,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
@@ -251,12 +251,12 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": "Kazo Pets"
   },
   {
    "name": "Lumaen Starweaver",
-   "level": 39,
+   "level": 40,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
@@ -271,7 +271,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 21,
+   "days": 22,
    "main": null
   },
   {
@@ -281,7 +281,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 17,
+   "days": 0,
    "main": null
   },
   {
@@ -301,7 +301,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -341,7 +341,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -356,7 +356,7 @@
   },
   {
    "name": "Rockspetard Apocalypse",
-   "level": 38,
+   "level": 39,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -371,17 +371,17 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 17,
+   "days": 18,
    "main": null
   },
   {
    "name": "Sheep Sheepulfsen",
-   "level": 33,
+   "level": 34,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 7,
+   "days": 0,
    "main": null
   },
   {
@@ -391,7 +391,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -401,7 +401,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -461,7 +461,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -486,7 +486,7 @@
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 44,
+   "level": 45,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -511,7 +511,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -546,7 +546,7 @@
   },
   {
    "name": "Senila Solveig",
-   "level": 12,
+   "level": 14,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Initiate",
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -620,17 +620,17 @@
   {
    "name": "Free Melly",
    "hk": 1093,
-   "mobs": 15892
+   "mobs": 16387
   },
   {
    "name": "Pork Likeorc",
-   "hk": 716,
-   "mobs": 10476
+   "hk": 843,
+   "mobs": 10614
   },
   {
    "name": "Ahyon Totempåle",
    "hk": 238,
-   "mobs": 17945
+   "mobs": 18393
   },
   {
    "name": "Zervi Grimveil",
@@ -639,13 +639,13 @@
   },
   {
    "name": "Wongo Wongo",
-   "hk": 118,
-   "mobs": 12461
+   "hk": 123,
+   "mobs": 12758
   },
   {
    "name": "Kazo Pets",
-   "hk": 79,
-   "mobs": 8961
+   "hk": 84,
+   "mobs": 9528
   },
   {
    "name": "Farseer Tedd",
@@ -660,17 +660,17 @@
   {
    "name": "Vatic Cane",
    "hk": 52,
-   "mobs": 7685
+   "mobs": 7778
   },
   {
    "name": "Serenia Malcador",
-   "hk": 45,
-   "mobs": 10580
+   "hk": 47,
+   "mobs": 10789
   },
   {
    "name": "Large Joseph",
-   "hk": 31,
-   "mobs": 10644
+   "hk": 32,
+   "mobs": 10744
   },
   {
    "name": "Oil Winterborne",
@@ -679,8 +679,8 @@
   },
   {
    "name": "Oily Starweaver",
-   "hk": 8,
-   "mobs": 5805
+   "hk": 9,
+   "mobs": 6034
   },
   {
    "name": "Big Oily",
@@ -715,7 +715,7 @@
   {
    "name": "Helehuichiri Tenderfart",
    "hk": 0,
-   "mobs": 93
+   "mobs": 100
   },
   {
    "name": "Hoofstomp Sunstrider",
@@ -745,7 +745,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 243
+   "mobs": 247
   },
   {
    "name": "Nightcrowler Felfury",
@@ -770,18 +770,18 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 1876
+   "mobs": 1888
   }
  ],
  "totals": {
-  "hk": 2685,
-  "mobs": 135212,
+  "hk": 2826,
+  "mobs": 137811,
   "chars": 31
  },
  "eliteSoldier": {
   "name": "Free Melly",
   "hk": 1093,
-  "mobs": 15892
+  "mobs": 16387
  },
  "week": {
   "resetAt": 1796194800,
@@ -792,23 +792,23 @@
    },
    {
     "name": "Pork Likeorc",
-    "gain": 417
+    "gain": 544
    },
    {
     "name": "Kazo Pets",
-    "gain": 13
-   },
-   {
-    "name": "Large Joseph",
-    "gain": 13
+    "gain": 18
    },
    {
     "name": "Wongo Wongo",
-    "gain": 11
+    "gain": 16
+   },
+   {
+    "name": "Large Joseph",
+    "gain": 14
    },
    {
     "name": "Serenia Malcador",
-    "gain": 8
+    "gain": 10
    },
    {
     "name": "Zervi Grimveil",
@@ -824,7 +824,7 @@
    },
    {
     "name": "Oily Starweaver",
-    "gain": 2
+    "gain": 3
    }
   ],
   "count": 10,
@@ -859,9 +859,9 @@
    "crafters": [
     {
      "name": "Serenia Malcador",
-     "rank": 243,
+     "rank": 253,
      "max": 300,
-     "recipes": 96
+     "recipes": 97
     },
     {
      "name": "Large Joseph",
@@ -940,7 +940,7 @@
    "crafters": [
     {
      "name": "Ahyon Totempåle",
-     "rank": 273,
+     "rank": 282,
      "max": 300,
      "recipes": 101
     },
