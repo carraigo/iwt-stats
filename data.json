@@ -1,6 +1,6 @@
 {
- "generated": 1796162641,
- "snapshotAt": 1796162503,
+ "generated": 1796197646,
+ "snapshotAt": 1796197638,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -16,7 +16,7 @@
   },
   {
    "name": "Vatic Cane",
-   "level": 48,
+   "level": 49,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Officer",
@@ -101,7 +101,7 @@
    "classFile": "PRIEST",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -351,7 +351,7 @@
    "classFile": "WARRIOR",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -411,7 +411,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -481,7 +481,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 7,
+   "days": 8,
    "main": null
   },
   {
@@ -531,7 +531,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 7,
+   "days": 8,
    "main": null
   },
   {
@@ -541,7 +541,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": "Vatic Cane"
   },
   {
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -606,7 +606,7 @@
   },
   {
    "name": "Large Joseph",
-   "level": 51,
+   "level": 52,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Guild Master",
@@ -645,7 +645,7 @@
   {
    "name": "Kazo Pets",
    "hk": 86,
-   "mobs": 9598
+   "mobs": 9613
   },
   {
    "name": "Farseer Tedd",
@@ -670,7 +670,7 @@
   {
    "name": "Large Joseph",
    "hk": 34,
-   "mobs": 11363
+   "mobs": 11625
   },
   {
    "name": "Oil Winterborne",
@@ -775,7 +775,7 @@
  ],
  "totals": {
   "hk": 2978,
-  "mobs": 141107,
+  "mobs": 141384,
   "chars": 31
  },
  "eliteSoldier": {
@@ -784,52 +784,21 @@
   "mobs": 16482
  },
  "week": {
-  "resetAt": 1796194800,
-  "top": [
+  "resetAt": 1796799600,
+  "top": [],
+  "count": 0,
+  "lastWeek": {
+   "name": "Pork Likeorc",
+   "gain": 680
+  },
+  "past": [
    {
+    "week": 2969,
     "name": "Pork Likeorc",
-    "gain": 680
-   },
-   {
-    "name": "Free Melly",
-    "gain": 644
-   },
-   {
-    "name": "Kazo Pets",
-    "gain": 20
-   },
-   {
-    "name": "Large Joseph",
-    "gain": 16
-   },
-   {
-    "name": "Wongo Wongo",
-    "gain": 16
-   },
-   {
-    "name": "Serenia Malcador",
-    "gain": 14
-   },
-   {
-    "name": "Zervi Grimveil",
-    "gain": 5
-   },
-   {
-    "name": "Ahyon Totempåle",
-    "gain": 4
-   },
-   {
-    "name": "Oily Starweaver",
-    "gain": 4
-   },
-   {
-    "name": "Farseer Tedd",
-    "gain": 3
+    "gain": 680,
+    "weeksAgo": 1
    }
-  ],
-  "count": 10,
-  "lastWeek": null,
-  "past": []
+  ]
  },
  "crafting": [
   {
