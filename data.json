@@ -1,6 +1,6 @@
 {
- "generated": 1796197646,
- "snapshotAt": 1796197638,
+ "generated": 1796226155,
+ "snapshotAt": 1796226147,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -31,7 +31,7 @@
    "classFile": "WARLOCK",
    "rank": "Officer",
    "rankIndex": 1,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "name": "Kazo Pets",
-   "level": 58,
+   "level": 59,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Veteran",
@@ -121,7 +121,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 43,
+   "level": 45,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 11,
+   "days": 12,
    "main": null
   },
   {
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": "Vatic Cane"
   },
   {
@@ -211,7 +211,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -246,12 +246,12 @@
   },
   {
    "name": "Kazo Lights",
-   "level": 9,
+   "level": 13,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": "Kazo Pets"
   },
   {
@@ -311,7 +311,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 24,
+   "days": 25,
    "main": null
   },
   {
@@ -356,7 +356,7 @@
   },
   {
    "name": "Rockspetard Apocalypse",
-   "level": 41,
+   "level": 42,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -396,7 +396,7 @@
   },
   {
    "name": "Viking Oil",
-   "level": 28,
+   "level": 29,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -421,7 +421,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -471,7 +471,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -501,7 +501,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -511,7 +511,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -546,7 +546,7 @@
   },
   {
    "name": "Senila Solveig",
-   "level": 18,
+   "level": 19,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Initiate",
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -625,7 +625,7 @@
   {
    "name": "Pork Likeorc",
    "hk": 979,
-   "mobs": 10859
+   "mobs": 10972
   },
   {
    "name": "Ahyon Totempåle",
@@ -640,12 +640,12 @@
   {
    "name": "Wongo Wongo",
    "hk": 123,
-   "mobs": 12758
+   "mobs": 12791
   },
   {
    "name": "Kazo Pets",
-   "hk": 86,
-   "mobs": 9613
+   "hk": 88,
+   "mobs": 9647
   },
   {
    "name": "Farseer Tedd",
@@ -655,7 +655,7 @@
   {
    "name": "Vatic Cane",
    "hk": 58,
-   "mobs": 8527
+   "mobs": 9124
   },
   {
    "name": "Scvotwo Treant",
@@ -665,12 +665,12 @@
   {
    "name": "Serenia Malcador",
    "hk": 51,
-   "mobs": 11135
+   "mobs": 11176
   },
   {
    "name": "Large Joseph",
    "hk": 34,
-   "mobs": 11625
+   "mobs": 11685
   },
   {
    "name": "Oil Winterborne",
@@ -680,7 +680,7 @@
   {
    "name": "Oily Starweaver",
    "hk": 10,
-   "mobs": 6462
+   "mobs": 6506
   },
   {
    "name": "Big Oily",
@@ -730,7 +730,7 @@
   {
    "name": "Kazo Lights",
    "hk": 0,
-   "mobs": 205
+   "mobs": 397
   },
   {
    "name": "Lawn Mooèr",
@@ -770,12 +770,12 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 2110
+   "mobs": 2269
   }
  ],
  "totals": {
-  "hk": 2978,
-  "mobs": 141384,
+  "hk": 2980,
+  "mobs": 142657,
   "chars": 31
  },
  "eliteSoldier": {
@@ -785,8 +785,13 @@
  },
  "week": {
   "resetAt": 1796799600,
-  "top": [],
-  "count": 0,
+  "top": [
+   {
+    "name": "Kazo Pets",
+    "gain": 2
+   }
+  ],
+  "count": 1,
   "lastWeek": {
    "name": "Pork Likeorc",
    "gain": 680
@@ -828,9 +833,9 @@
    "crafters": [
     {
      "name": "Serenia Malcador",
-     "rank": 254,
+     "rank": 255,
      "max": 300,
-     "recipes": 99
+     "recipes": 100
     },
     {
      "name": "Large Joseph",
@@ -843,6 +848,12 @@
      "rank": 150,
      "max": 150,
      "recipes": 18
+    },
+    {
+     "name": "Kazo Lights",
+     "rank": 4,
+     "max": 75,
+     "recipes": 5
     },
     {
      "name": "Free Melly",
@@ -862,20 +873,20 @@
      "recipes": 54
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 150,
-     "max": 150,
-     "recipes": 24
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 12
     },
     {
+     "name": "Ashano Julzara",
+     "rank": 150,
+     "max": 150,
+     "recipes": 24
+    },
+    {
      "name": "Oil Winterborne",
-     "rank": 7,
+     "rank": 9,
      "max": 75,
      "recipes": 5
     }
@@ -961,16 +972,16 @@
      "recipes": 46
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 150,
-     "max": 150,
-     "recipes": 0
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 55
+    },
+    {
+     "name": "Ashano Julzara",
+     "rank": 150,
+     "max": 150,
+     "recipes": 0
     },
     {
      "name": "Free Melly",
