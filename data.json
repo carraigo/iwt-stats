@@ -1,12 +1,12 @@
 {
- "generated": 1796125373,
- "snapshotAt": 1796125364,
+ "generated": 1796162641,
+ "snapshotAt": 1796162503,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
   {
    "name": "Pork Likeorc",
-   "level": 49,
+   "level": 50,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Officer",
@@ -16,7 +16,7 @@
   },
   {
    "name": "Vatic Cane",
-   "level": 47,
+   "level": 48,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Officer",
@@ -31,12 +31,12 @@
    "classFile": "WARLOCK",
    "rank": "Officer",
    "rankIndex": 1,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Aders War",
-   "level": 56,
+   "level": 57,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Veteran",
@@ -131,12 +131,12 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Bubble Error",
-   "level": 42,
+   "level": 43,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -166,7 +166,7 @@
   },
   {
    "name": "Drakir Felmaw",
-   "level": 52,
+   "level": 53,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
@@ -181,7 +181,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 22,
+   "days": 23,
    "main": null
   },
   {
@@ -231,12 +231,12 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": null
   },
   {
    "name": "Hunter Heman",
-   "level": 59,
+   "level": 60,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Member",
@@ -251,12 +251,12 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": "Kazo Pets"
   },
   {
    "name": "Lumaen Starweaver",
-   "level": 40,
+   "level": 41,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
@@ -271,7 +271,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 22,
+   "days": 23,
    "main": null
   },
   {
@@ -281,7 +281,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -301,7 +301,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -311,12 +311,12 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 23,
+   "days": 24,
    "main": null
   },
   {
    "name": "Oily Starweaver",
-   "level": 40,
+   "level": 42,
    "class": "Shaman",
    "classFile": "SHAMAN",
    "rank": "Member",
@@ -341,7 +341,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": null
   },
   {
@@ -356,7 +356,7 @@
   },
   {
    "name": "Rockspetard Apocalypse",
-   "level": 40,
+   "level": 41,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -371,7 +371,7 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 18,
+   "days": 19,
    "main": null
   },
   {
@@ -391,12 +391,12 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 9,
+   "days": 10,
    "main": null
   },
   {
    "name": "Viking Oil",
-   "level": 27,
+   "level": 28,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -421,7 +421,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -431,7 +431,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 0,
    "main": "Viking Oil"
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -486,7 +486,7 @@
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 45,
+   "level": 46,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -501,7 +501,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -546,7 +546,7 @@
   },
   {
    "name": "Senila Solveig",
-   "level": 14,
+   "level": 18,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Initiate",
@@ -581,7 +581,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": "Vatic Cane"
   },
   {
@@ -601,7 +601,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -619,18 +619,18 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 1093,
-   "mobs": 16387
+   "hk": 1094,
+   "mobs": 16482
   },
   {
    "name": "Pork Likeorc",
-   "hk": 967,
-   "mobs": 10744
+   "hk": 979,
+   "mobs": 10859
   },
   {
    "name": "Ahyon Totempåle",
    "hk": 238,
-   "mobs": 18393
+   "mobs": 18756
   },
   {
    "name": "Zervi Grimveil",
@@ -644,8 +644,8 @@
   },
   {
    "name": "Kazo Pets",
-   "hk": 84,
-   "mobs": 9528
+   "hk": 86,
+   "mobs": 9598
   },
   {
    "name": "Farseer Tedd",
@@ -654,8 +654,8 @@
   },
   {
    "name": "Vatic Cane",
-   "hk": 56,
-   "mobs": 8080
+   "hk": 58,
+   "mobs": 8527
   },
   {
    "name": "Scvotwo Treant",
@@ -665,12 +665,12 @@
   {
    "name": "Serenia Malcador",
    "hk": 51,
-   "mobs": 11062
+   "mobs": 11135
   },
   {
    "name": "Large Joseph",
    "hk": 34,
-   "mobs": 11112
+   "mobs": 11363
   },
   {
    "name": "Oil Winterborne",
@@ -679,8 +679,8 @@
   },
   {
    "name": "Oily Starweaver",
-   "hk": 9,
-   "mobs": 6034
+   "hk": 10,
+   "mobs": 6462
   },
   {
    "name": "Big Oily",
@@ -770,33 +770,33 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 1924
+   "mobs": 2110
   }
  ],
  "totals": {
-  "hk": 2960,
-  "mobs": 139079,
+  "hk": 2978,
+  "mobs": 141107,
   "chars": 31
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 1093,
-  "mobs": 16387
+  "hk": 1094,
+  "mobs": 16482
  },
  "week": {
   "resetAt": 1796194800,
   "top": [
    {
     "name": "Pork Likeorc",
-    "gain": 668
+    "gain": 680
    },
    {
     "name": "Free Melly",
-    "gain": 643
+    "gain": 644
    },
    {
     "name": "Kazo Pets",
-    "gain": 18
+    "gain": 20
    },
    {
     "name": "Large Joseph",
@@ -819,11 +819,11 @@
     "gain": 4
    },
    {
-    "name": "Farseer Tedd",
-    "gain": 3
+    "name": "Oily Starweaver",
+    "gain": 4
    },
    {
-    "name": "Oily Starweaver",
+    "name": "Farseer Tedd",
     "gain": 3
    }
   ],
@@ -861,7 +861,7 @@
      "name": "Serenia Malcador",
      "rank": 254,
      "max": 300,
-     "recipes": 0
+     "recipes": 99
     },
     {
      "name": "Large Joseph",
@@ -871,9 +871,9 @@
     },
     {
      "name": "Viking Oil",
-     "rank": 117,
+     "rank": 150,
      "max": 150,
-     "recipes": 16
+     "recipes": 18
     },
     {
      "name": "Free Melly",
