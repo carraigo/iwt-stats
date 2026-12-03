@@ -1,12 +1,12 @@
 {
- "generated": 1796242311,
- "snapshotAt": 1796242305,
+ "generated": 1796285946,
+ "snapshotAt": 1796285937,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
   {
    "name": "Pork Likeorc",
-   "level": 50,
+   "level": 51,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Officer",
@@ -36,7 +36,7 @@
   },
   {
    "name": "Aders War",
-   "level": 57,
+   "level": 58,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Veteran",
@@ -76,7 +76,7 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 41,
+   "level": 42,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
@@ -96,7 +96,7 @@
   },
   {
    "name": "Torsten Tourettes",
-   "level": 59,
+   "level": 60,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Veteran",
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 45,
+   "level": 46,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -161,12 +161,12 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": "Vatic Cane"
   },
   {
    "name": "Drakir Felmaw",
-   "level": 53,
+   "level": 54,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
@@ -191,7 +191,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -351,12 +351,12 @@
    "classFile": "WARRIOR",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
    "name": "Rockspetard Apocalypse",
-   "level": 42,
+   "level": 43,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -371,7 +371,7 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 19,
+   "days": 20,
    "main": null
   },
   {
@@ -391,7 +391,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 10,
+   "days": 11,
    "main": null
   },
   {
@@ -411,7 +411,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -481,7 +481,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -491,7 +491,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -531,7 +531,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -541,12 +541,12 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
    "name": "Senila Solveig",
-   "level": 20,
+   "level": 21,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Initiate",
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": "Vatic Cane"
   },
   {
@@ -581,7 +581,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": "Vatic Cane"
   },
   {
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -670,7 +670,7 @@
   {
    "name": "Large Joseph",
    "hk": 34,
-   "mobs": 11753
+   "mobs": 11809
   },
   {
    "name": "Oil Winterborne",
@@ -775,7 +775,7 @@
  ],
  "totals": {
   "hk": 2982,
-  "mobs": 144035,
+  "mobs": 144091,
   "chars": 31
  },
  "eliteSoldier": {
