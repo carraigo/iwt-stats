@@ -1,6 +1,6 @@
 {
- "generated": 1796285946,
- "snapshotAt": 1796285937,
+ "generated": 1796312509,
+ "snapshotAt": 1796312501,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -86,7 +86,7 @@
   },
   {
    "name": "Serenia Malcador",
-   "level": 58,
+   "level": 59,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Veteran",
@@ -121,7 +121,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 12,
+   "days": 13,
    "main": null
   },
   {
@@ -211,7 +211,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": "Large Joseph"
   },
   {
@@ -311,7 +311,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 25,
+   "days": 26,
    "main": null
   },
   {
@@ -341,7 +341,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -421,7 +421,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Large Joseph"
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -471,7 +471,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -501,7 +501,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
@@ -511,7 +511,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Large Joseph"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -620,17 +620,17 @@
   {
    "name": "Free Melly",
    "hk": 1095,
-   "mobs": 16836
+   "mobs": 17273
   },
   {
    "name": "Pork Likeorc",
-   "hk": 979,
-   "mobs": 10988
+   "hk": 982,
+   "mobs": 11106
   },
   {
    "name": "Ahyon Totempåle",
    "hk": 238,
-   "mobs": 18927
+   "mobs": 19292
   },
   {
    "name": "Zervi Grimveil",
@@ -640,12 +640,12 @@
   {
    "name": "Wongo Wongo",
    "hk": 123,
-   "mobs": 12804
+   "mobs": 12860
   },
   {
    "name": "Kazo Pets",
    "hk": 89,
-   "mobs": 9973
+   "mobs": 10410
   },
   {
    "name": "Farseer Tedd",
@@ -655,22 +655,22 @@
   {
    "name": "Vatic Cane",
    "hk": 58,
-   "mobs": 9142
+   "mobs": 9205
   },
   {
    "name": "Scvotwo Treant",
    "hk": 53,
-   "mobs": 5267
+   "mobs": 5438
   },
   {
    "name": "Serenia Malcador",
    "hk": 51,
-   "mobs": 11176
+   "mobs": 11321
   },
   {
    "name": "Large Joseph",
-   "hk": 34,
-   "mobs": 11809
+   "hk": 36,
+   "mobs": 11923
   },
   {
    "name": "Oil Winterborne",
@@ -680,7 +680,7 @@
   {
    "name": "Oily Starweaver",
    "hk": 10,
-   "mobs": 6569
+   "mobs": 6600
   },
   {
    "name": "Big Oily",
@@ -774,14 +774,14 @@
   }
  ],
  "totals": {
-  "hk": 2982,
-  "mobs": 144091,
+  "hk": 2987,
+  "mobs": 146028,
   "chars": 31
  },
  "eliteSoldier": {
   "name": "Free Melly",
   "hk": 1095,
-  "mobs": 16836
+  "mobs": 17273
  },
  "week": {
   "resetAt": 1796799600,
@@ -791,11 +791,19 @@
     "gain": 3
    },
    {
+    "name": "Pork Likeorc",
+    "gain": 3
+   },
+   {
+    "name": "Large Joseph",
+    "gain": 2
+   },
+   {
     "name": "Free Melly",
     "gain": 1
    }
   ],
-  "count": 2,
+  "count": 4,
   "lastWeek": {
    "name": "Pork Likeorc",
    "gain": 680
@@ -837,7 +845,7 @@
    "crafters": [
     {
      "name": "Serenia Malcador",
-     "rank": 255,
+     "rank": 258,
      "max": 300,
      "recipes": 100
     },
