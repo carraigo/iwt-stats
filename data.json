@@ -1,6 +1,6 @@
 {
- "generated": 1796312509,
- "snapshotAt": 1796312501,
+ "generated": 1796326203,
+ "snapshotAt": 1796325329,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.0",
  "roster": [
@@ -26,7 +26,7 @@
   },
   {
    "name": "Wongo Wongo",
-   "level": 59,
+   "level": 60,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Officer",
@@ -181,7 +181,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 24,
+   "days": 25,
    "main": null
   },
   {
@@ -231,7 +231,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -281,7 +281,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -301,7 +301,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -381,7 +381,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -431,7 +431,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Viking Oil"
   },
   {
@@ -491,7 +491,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -546,7 +546,7 @@
   },
   {
    "name": "Senila Solveig",
-   "level": 21,
+   "level": 22,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Initiate",
@@ -619,13 +619,13 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 1095,
-   "mobs": 17273
+   "hk": 1097,
+   "mobs": 17621
   },
   {
    "name": "Pork Likeorc",
    "hk": 982,
-   "mobs": 11106
+   "mobs": 11239
   },
   {
    "name": "Ahyon Totempåle",
@@ -640,12 +640,12 @@
   {
    "name": "Wongo Wongo",
    "hk": 123,
-   "mobs": 12860
+   "mobs": 12916
   },
   {
    "name": "Kazo Pets",
-   "hk": 89,
-   "mobs": 10410
+   "hk": 90,
+   "mobs": 10415
   },
   {
    "name": "Farseer Tedd",
@@ -670,7 +670,7 @@
   {
    "name": "Large Joseph",
    "hk": 36,
-   "mobs": 11923
+   "mobs": 11943
   },
   {
    "name": "Oil Winterborne",
@@ -730,7 +730,7 @@
   {
    "name": "Kazo Lights",
    "hk": 0,
-   "mobs": 497
+   "mobs": 535
   },
   {
    "name": "Lawn Mooèr",
@@ -774,20 +774,24 @@
   }
  ],
  "totals": {
-  "hk": 2987,
-  "mobs": 146028,
+  "hk": 2990,
+  "mobs": 146628,
   "chars": 31
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 1095,
-  "mobs": 17273
+  "hk": 1097,
+  "mobs": 17621
  },
  "week": {
   "resetAt": 1796799600,
   "top": [
    {
     "name": "Kazo Pets",
+    "gain": 4
+   },
+   {
+    "name": "Free Melly",
     "gain": 3
    },
    {
@@ -797,10 +801,6 @@
    {
     "name": "Large Joseph",
     "gain": 2
-   },
-   {
-    "name": "Free Melly",
-    "gain": 1
    }
   ],
   "count": 4,
@@ -825,7 +825,7 @@
      "name": "Free Melly",
      "rank": 300,
      "max": 300,
-     "recipes": 17
+     "recipes": 18
     },
     {
      "name": "Hoofstomp Sunstrider",
@@ -863,9 +863,9 @@
     },
     {
      "name": "Kazo Lights",
-     "rank": 4,
-     "max": 75,
-     "recipes": 5
+     "rank": 75,
+     "max": 150,
+     "recipes": 6
     },
     {
      "name": "Free Melly",
@@ -885,16 +885,16 @@
      "recipes": 54
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 150,
-     "max": 150,
-     "recipes": 24
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 12
+    },
+    {
+     "name": "Ashano Julzara",
+     "rank": 150,
+     "max": 150,
+     "recipes": 24
     },
     {
      "name": "Oil Winterborne",
@@ -984,16 +984,16 @@
      "recipes": 46
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 150,
-     "max": 150,
-     "recipes": 0
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 55
+    },
+    {
+     "name": "Ashano Julzara",
+     "rank": 150,
+     "max": 150,
+     "recipes": 0
     },
     {
      "name": "Free Melly",
