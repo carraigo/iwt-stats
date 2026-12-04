@@ -1,8 +1,8 @@
 {
- "generated": 1796344314,
- "snapshotAt": 1796344305,
+ "generated": 1796394632,
+ "snapshotAt": 1796394625,
  "guild": "Issues with Tissues",
- "addonVersion": "1.5.0",
+ "addonVersion": "1.4.3",
  "roster": [
   {
    "name": "Pork Likeorc",
@@ -76,12 +76,12 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 42,
+   "level": 43,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -121,7 +121,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 46,
+   "level": 47,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 13,
+   "days": 14,
    "main": null
   },
   {
@@ -191,7 +191,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -211,7 +211,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": "Large Joseph"
   },
   {
@@ -311,7 +311,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 26,
+   "days": 27,
    "main": null
   },
   {
@@ -346,19 +346,9 @@
   },
   {
    "name": "Rhozak Warbreaker",
-   "level": 32,
+   "level": 33,
    "class": "Warrior",
    "classFile": "WARRIOR",
-   "rank": "Member",
-   "rankIndex": 3,
-   "days": 4,
-   "main": null
-  },
-  {
-   "name": "Rockspetard Apocalypse",
-   "level": 43,
-   "class": "Priest",
-   "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
    "days": 0,
@@ -376,12 +366,12 @@
   },
   {
    "name": "Sheep Sheepulfsen",
-   "level": 34,
+   "level": 35,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -441,7 +431,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Large Joseph"
   },
   {
@@ -471,7 +461,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -501,7 +491,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": null
   },
   {
@@ -511,7 +501,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Large Joseph"
   },
   {
@@ -521,7 +511,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": "Large Joseph"
   },
   {
@@ -536,13 +526,13 @@
   },
   {
    "name": "Oily Winterborne",
-   "level": 11,
+   "level": 14,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
    "days": 0,
-   "main": null
+   "main": "Viking Oil"
   },
   {
    "name": "Ojiisan Lonewolf",
@@ -551,7 +541,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 0,
    "main": null
   },
   {
@@ -571,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": "Vatic Cane"
   },
   {
@@ -581,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -596,9 +586,19 @@
   },
   {
    "name": "Tommy Tourettes",
-   "level": 10,
+   "level": 12,
    "class": "Mage",
    "classFile": "MAGE",
+   "rank": "Initiate",
+   "rankIndex": 4,
+   "days": 0,
+   "main": null
+  },
+  {
+   "name": "Vasoplegic Doom",
+   "level": 4,
+   "class": "Warlock",
+   "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
    "days": 0,
@@ -611,12 +611,12 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Large Joseph",
-   "level": 54,
+   "level": 55,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Guild Master",
@@ -625,7 +625,7 @@
    "main": null
   }
  ],
- "players": 51,
+ "players": 50,
  "kills": [
   {
    "name": "Free Melly",
@@ -649,8 +649,8 @@
   },
   {
    "name": "Wongo Wongo",
-   "hk": 123,
-   "mobs": 12928
+   "hk": 125,
+   "mobs": 12940
   },
   {
    "name": "Kazo Pets",
@@ -660,7 +660,7 @@
   {
    "name": "Vatic Cane",
    "hk": 64,
-   "mobs": 9749
+   "mobs": 9857
   },
   {
    "name": "Farseer Tedd",
@@ -669,8 +669,8 @@
   },
   {
    "name": "Scvotwo Treant",
-   "hk": 53,
-   "mobs": 5438
+   "hk": 54,
+   "mobs": 5710
   },
   {
    "name": "Serenia Malcador",
@@ -680,7 +680,7 @@
   {
    "name": "Large Joseph",
    "hk": 42,
-   "mobs": 12482
+   "mobs": 12625
   },
   {
    "name": "Oil Winterborne",
@@ -700,7 +700,7 @@
   {
    "name": "Clane Stocious",
    "hk": 1,
-   "mobs": 458
+   "mobs": 469
   },
   {
    "name": "Ashano Julzara",
@@ -763,6 +763,11 @@
    "mobs": 0
   },
   {
+   "name": "Oily Winterborne",
+   "hk": 0,
+   "mobs": 443
+  },
+  {
    "name": "Skelli Tony",
    "hk": 0,
    "mobs": 150
@@ -784,9 +789,9 @@
   }
  ],
  "totals": {
-  "hk": 3009,
-  "mobs": 149272,
-  "chars": 31
+  "hk": 3012,
+  "mobs": 150261,
+  "chars": 32
  },
  "eliteSoldier": {
   "name": "Free Melly",
@@ -813,11 +818,19 @@
     "gain": 3
    },
    {
+    "name": "Wongo Wongo",
+    "gain": 2
+   },
+   {
     "name": "Ahyon Totempåle",
+    "gain": 1
+   },
+   {
+    "name": "Scvotwo Treant",
     "gain": 1
    }
   ],
-  "count": 5,
+  "count": 7,
   "lastWeek": {
    "name": "Pork Likeorc",
    "gain": 680
@@ -915,6 +928,11 @@
      "rank": 9,
      "max": 75,
      "recipes": 5
+    },
+    {
+     "name": "Oily Winterborne",
+     "rank": 8,
+     "max": 75
     }
    ]
   },
@@ -958,9 +976,9 @@
     },
     {
      "name": "Scvotwo Treant",
-     "rank": 178,
+     "rank": 184,
      "max": 225,
-     "recipes": 79
+     "recipes": 82
     },
     {
      "name": "Oily Starweaver",
@@ -1008,6 +1026,11 @@
      "rank": 150,
      "max": 150,
      "recipes": 55
+    },
+    {
+     "name": "Oily Winterborne",
+     "rank": 150,
+     "max": 150
     },
     {
      "name": "Free Melly",
