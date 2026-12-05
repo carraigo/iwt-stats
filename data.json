@@ -1,8 +1,8 @@
 {
- "generated": 1796394632,
- "snapshotAt": 1796394625,
+ "generated": 1796414931,
+ "snapshotAt": 1796414923,
  "guild": "Issues with Tissues",
- "addonVersion": "1.4.3",
+ "addonVersion": "1.5.1",
  "roster": [
   {
    "name": "Pork Likeorc",
@@ -36,7 +36,7 @@
   },
   {
    "name": "Aders War",
-   "level": 59,
+   "level": 60,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Veteran",
@@ -61,7 +61,7 @@
    "classFile": "HUNTER",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -71,7 +71,7 @@
    "classFile": "SHAMAN",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -166,7 +166,7 @@
   },
   {
    "name": "Drakir Felmaw",
-   "level": 54,
+   "level": 55,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
@@ -181,7 +181,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 25,
+   "days": 26,
    "main": null
   },
   {
@@ -271,7 +271,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 25,
+   "days": 26,
    "main": null
   },
   {
@@ -281,7 +281,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -301,7 +301,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 5,
+   "days": 0,
    "main": null
   },
   {
@@ -326,7 +326,7 @@
   },
   {
    "name": "Pickled Unyen",
-   "level": 46,
+   "level": 47,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -386,7 +386,7 @@
   },
   {
    "name": "Viking Oil",
-   "level": 30,
+   "level": 31,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -411,17 +411,17 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
    "name": "Big Oily",
-   "level": 32,
+   "level": 33,
    "class": "Warrior",
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": "Viking Oil"
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -476,7 +476,7 @@
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 46,
+   "level": 47,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -526,7 +526,7 @@
   },
   {
    "name": "Oily Winterborne",
-   "level": 14,
+   "level": 15,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -629,18 +629,18 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 1097,
-   "mobs": 17797
+   "hk": 1100,
+   "mobs": 17963
   },
   {
    "name": "Pork Likeorc",
    "hk": 988,
-   "mobs": 11780
+   "mobs": 11785
   },
   {
    "name": "Ahyon Totempåle",
-   "hk": 239,
-   "mobs": 19850
+   "hk": 245,
+   "mobs": 20149
   },
   {
    "name": "Zervi Grimveil",
@@ -650,7 +650,7 @@
   {
    "name": "Wongo Wongo",
    "hk": 125,
-   "mobs": 12940
+   "mobs": 12953
   },
   {
    "name": "Kazo Pets",
@@ -660,7 +660,7 @@
   {
    "name": "Vatic Cane",
    "hk": 64,
-   "mobs": 9857
+   "mobs": 9904
   },
   {
    "name": "Farseer Tedd",
@@ -680,7 +680,7 @@
   {
    "name": "Large Joseph",
    "hk": 42,
-   "mobs": 12625
+   "mobs": 12644
   },
   {
    "name": "Oil Winterborne",
@@ -695,7 +695,7 @@
   {
    "name": "Big Oily",
    "hk": 2,
-   "mobs": 2795
+   "mobs": 2861
   },
   {
    "name": "Clane Stocious",
@@ -765,7 +765,7 @@
   {
    "name": "Oily Winterborne",
    "hk": 0,
-   "mobs": 443
+   "mobs": 556
   },
   {
    "name": "Skelli Tony",
@@ -785,18 +785,18 @@
   {
    "name": "Viking Oil",
    "hk": 0,
-   "mobs": 2378
+   "mobs": 2478
   }
  ],
  "totals": {
-  "hk": 3012,
-  "mobs": 150261,
+  "hk": 3021,
+  "mobs": 151089,
   "chars": 32
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 1097,
-  "mobs": 17797
+  "hk": 1100,
+  "mobs": 17963
  },
  "week": {
   "resetAt": 1796799600,
@@ -810,20 +810,20 @@
     "gain": 8
    },
    {
+    "name": "Ahyon Totempåle",
+    "gain": 7
+   },
+   {
+    "name": "Free Melly",
+    "gain": 6
+   },
+   {
     "name": "Kazo Pets",
     "gain": 4
    },
    {
-    "name": "Free Melly",
-    "gain": 3
-   },
-   {
     "name": "Wongo Wongo",
     "gain": 2
-   },
-   {
-    "name": "Ahyon Totempåle",
-    "gain": 1
    },
    {
     "name": "Scvotwo Treant",
@@ -924,15 +924,16 @@
      "recipes": 12
     },
     {
+     "name": "Oily Winterborne",
+     "rank": 11,
+     "max": 75,
+     "recipes": 0
+    },
+    {
      "name": "Oil Winterborne",
      "rank": 9,
      "max": 75,
      "recipes": 5
-    },
-    {
-     "name": "Oily Winterborne",
-     "rank": 8,
-     "max": 75
     }
    ]
   },
@@ -941,7 +942,7 @@
    "crafters": [
     {
      "name": "Pork Likeorc",
-     "rank": 271,
+     "rank": 276,
      "max": 300,
      "recipes": 49
     },
@@ -1030,7 +1031,8 @@
     {
      "name": "Oily Winterborne",
      "rank": 150,
-     "max": 150
+     "max": 150,
+     "recipes": 16
     },
     {
      "name": "Free Melly",
