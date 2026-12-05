@@ -1,12 +1,12 @@
 {
- "generated": 1796414931,
- "snapshotAt": 1796414923,
+ "generated": 1796455008,
+ "snapshotAt": 1796455002,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.1",
  "roster": [
   {
    "name": "Pork Likeorc",
-   "level": 52,
+   "level": 53,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Officer",
@@ -111,7 +111,7 @@
    "classFile": "WARRIOR",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": "Vatic Cane"
   },
   {
@@ -191,7 +191,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": null
   },
   {
@@ -226,7 +226,7 @@
   },
   {
    "name": "Holygraphic Death",
-   "level": 32,
+   "level": 33,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -251,7 +251,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": "Kazo Pets"
   },
   {
@@ -261,7 +261,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -291,7 +291,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -326,7 +326,7 @@
   },
   {
    "name": "Pickled Unyen",
-   "level": 47,
+   "level": 48,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -341,7 +341,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -361,12 +361,12 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 21,
+   "days": 22,
    "main": null
   },
   {
    "name": "Sheep Sheepulfsen",
-   "level": 35,
+   "level": 36,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Member",
@@ -381,7 +381,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 12,
+   "days": 13,
    "main": null
   },
   {
@@ -401,7 +401,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 4,
+   "days": 0,
    "main": null
   },
   {
@@ -471,12 +471,12 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 10,
+   "days": 11,
    "main": null
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 47,
+   "level": 48,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -521,7 +521,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 10,
+   "days": 11,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": "Vatic Cane"
   },
   {
@@ -581,7 +581,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 8,
+   "days": 9,
    "main": "Vatic Cane"
   },
   {
@@ -629,28 +629,28 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 1100,
-   "mobs": 17963
+   "hk": 1101,
+   "mobs": 18370
   },
   {
    "name": "Pork Likeorc",
-   "hk": 988,
-   "mobs": 11785
+   "hk": 994,
+   "mobs": 12339
   },
   {
    "name": "Ahyon Totempåle",
    "hk": 245,
-   "mobs": 20149
+   "mobs": 20376
   },
   {
    "name": "Zervi Grimveil",
    "hk": 172,
-   "mobs": 6292
+   "mobs": 6368
   },
   {
    "name": "Wongo Wongo",
    "hk": 125,
-   "mobs": 12953
+   "mobs": 13101
   },
   {
    "name": "Kazo Pets",
@@ -675,12 +675,12 @@
   {
    "name": "Serenia Malcador",
    "hk": 51,
-   "mobs": 11329
+   "mobs": 11418
   },
   {
    "name": "Large Joseph",
    "hk": 42,
-   "mobs": 12644
+   "mobs": 12766
   },
   {
    "name": "Oil Winterborne",
@@ -789,21 +789,21 @@
   }
  ],
  "totals": {
-  "hk": 3021,
-  "mobs": 151089,
+  "hk": 3028,
+  "mobs": 152712,
   "chars": 32
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 1100,
-  "mobs": 17963
+  "hk": 1101,
+  "mobs": 18370
  },
  "week": {
   "resetAt": 1796799600,
   "top": [
    {
     "name": "Pork Likeorc",
-    "gain": 9
+    "gain": 15
    },
    {
     "name": "Large Joseph",
@@ -815,7 +815,7 @@
    },
    {
     "name": "Free Melly",
-    "gain": 6
+    "gain": 7
    },
    {
     "name": "Kazo Pets",
@@ -872,7 +872,7 @@
    "crafters": [
     {
      "name": "Serenia Malcador",
-     "rank": 258,
+     "rank": 259,
      "max": 300,
      "recipes": 100
     },
@@ -1023,16 +1023,16 @@
      "recipes": 0
     },
     {
-     "name": "Magia Musculorum",
-     "rank": 150,
-     "max": 150,
-     "recipes": 55
-    },
-    {
      "name": "Oily Winterborne",
      "rank": 150,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Magia Musculorum",
+     "rank": 150,
+     "max": 150,
+     "recipes": 55
     },
     {
      "name": "Free Melly",
