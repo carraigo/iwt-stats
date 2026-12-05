@@ -288,16 +288,32 @@ function render(d) {
   $("foot").textContent = "Made from the Issues with Tissues addon's shared guild data" + (d.addonVersion ? `, version ${d.addonVersion}.` : ".");
 }
 
-// ---- Diagnostics reports: "IWT1." + base64(JSON) + "." + Adler-32 of the JSON ----
+// ---- Diagnostics reports: "IWT2." + base64(JSON) + "." + Adler-32 + "." + seal (older: "IWT1.", no seal) ----
+// The Adler-32 catches copy mistakes; the seal (same sums as the addon's Report.Seal) shows hand edits.
 const REPO = "https://github.com/carraigo/issues-with-tissues";
 function adler32(bytes) { let a = 1, b = 0; for (const x of bytes) { a = (a + x) % 65521; b = (b + a) % 65521; }
   return b.toString(16).padStart(4, "0") + a.toString(16).padStart(4, "0"); }
+const SEAL_KEY = "IwT:soft-tissue:2b7f9e41c3";
+function seal(bytes) {
+  const key = new TextEncoder().encode(SEAL_KEY), kn = key.length;
+  return [[48271, 2147483647, 19], [40692, 2147483399, 77]].map(([mult, mod, start], li) => {
+    let h = start;
+    for (let i = 0; i < kn; i++) h = (h * mult + key[i] * 256 + li + 1) % mod;
+    for (let i = 0; i < bytes.length; i++) h = (h * mult + bytes[i] * 256 + key[i % kn]) % mod;
+    for (let i = 0; i < kn; i++) h = (h * mult + key[i]) % mod;
+    return h.toString(16).padStart(8, "0");
+  }).join("");
+}
+// sealed: true (checks out), false (edited), null (older addon, no seal)
 function decodeReport(text) {
-  const m = text.replace(/\s+/g, "").match(/^IWT1\.([A-Za-z0-9+/=]+)\.([0-9a-f]{8})$/);
-  if (!m) throw new Error("That doesn't look like a report. It should start with IWT1. Copy it again from /iwt report.");
-  const bytes = Uint8Array.from(atob(m[1]), c => c.charCodeAt(0));
-  if (adler32(bytes) !== m[2]) throw new Error("The report got cut off or changed while copying. Copy it again from /iwt report.");
-  return JSON.parse(new TextDecoder().decode(bytes));
+  const m = text.replace(/\s+/g, "").match(/^IWT([12])\.([A-Za-z0-9+/=]+)\.([0-9a-f]{8})(?:\.([0-9a-f]{16}))?$/);
+  if (!m || (m[1] === "2") !== !!m[4]) throw new Error("That doesn't look like a report. It should start with IWT. Copy it again from /iwt report.");
+  const bytes = Uint8Array.from(atob(m[2]), c => c.charCodeAt(0));
+  const sealed = m[4] ? seal(bytes) === m[4] : null;
+  if (adler32(bytes) !== m[3] && sealed !== false) throw new Error("The report got cut off or changed while copying. Copy it again from /iwt report.");
+  const r = JSON.parse(new TextDecoder().decode(bytes));
+  // A report made by a sealing addon (v2+) passed off as an old unsealed one: edited too.
+  return { r, sealed: sealed === null && (r.v || 1) >= 2 ? false : sealed };
 }
 const when = t => t ? new Date(t * 1000).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "?";
 function summary(r) {
@@ -309,11 +325,13 @@ function summary(r) {
 function showReport(raw) {
   const st = $("reportStatus"), view = $("reportView");
   let r;
-  try { r = decodeReport(raw); } catch (e) { st.innerHTML = `<span class="bad">${esc(e.message)}</span>`; view.hidden = true; return; }
-  st.innerHTML = `<span class="ok">Report checks out.</span>`;
+  let sealed;
+  try { ({ r, sealed } = decodeReport(raw)); } catch (e) { st.innerHTML = `<span class="bad">${esc(e.message)}</span>`; view.hidden = true; return; }
+  st.innerHTML = sealed === false ? `<span class="bad">Edited: this report was changed after the addon made it. Its contents can't be trusted.</span>`
+    : sealed ? `<span class="ok">Report checks out (sealed by the addon).</span>` : `<span class="ok">Report checks out.</span> <span class="muted">(older addon, no seal)</span>`;
   const cnt = o => Object.entries(o || {}).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(k)} ${v}`).join(", ") || "none";
-  const title = `Diagnostics report: ${r.addon}` + (r.errorTotal ? `, ${r.errorTotal} error${r.errorTotal === 1 ? "" : "s"}` : "");
-  const body = summary(r) + "\n\n<!-- The report (decode at carraigo.github.io/iwt-stats/#report) -->\n```\n" + raw.trim() + "\n```\n";
+  const title = (sealed === false ? "[EDITED] " : "") + `Diagnostics report: ${r.addon}` + (r.errorTotal ? `, ${r.errorTotal} error${r.errorTotal === 1 ? "" : "s"}` : "");
+  const body = (sealed === false ? "**Warning: the seal doesn't match. This report was edited after the addon made it.**\n\n" : "") + summary(r) + "\n\n<!-- The report (decode at carraigo.github.io/iwt-stats/#report) -->\n```\n" + raw.trim() + "\n```\n";
   const url = `${REPO}/issues/new?labels=diagnostics&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   const tooLong = url.length > 7800;
   const issueUrl = tooLong ? `${REPO}/issues/new?labels=diagnostics&title=${encodeURIComponent(title)}&body=${encodeURIComponent(summary(r) + "\n\nPaste the report below:\n\n")}` : url;
