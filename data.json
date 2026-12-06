@@ -1,6 +1,6 @@
 {
- "generated": 1796521154,
- "snapshotAt": 1796521009,
+ "generated": 1796568704,
+ "snapshotAt": 1796568697,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -116,7 +116,7 @@
   },
   {
    "name": "Ashano Julzara",
-   "level": 16,
+   "level": 20,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Member",
@@ -136,7 +136,7 @@
   },
   {
    "name": "Bubble Error",
-   "level": 48,
+   "level": 49,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 15,
+   "days": 16,
    "main": null
   },
   {
@@ -211,12 +211,12 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 4,
+   "days": 5,
    "main": "Large Joseph"
   },
   {
    "name": "Heliga Heman",
-   "level": 47,
+   "level": 49,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -246,7 +246,7 @@
   },
   {
    "name": "Kazo Lights",
-   "level": 22,
+   "level": 25,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -311,7 +311,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 28,
+   "days": 29,
    "main": null
   },
   {
@@ -326,7 +326,7 @@
   },
   {
    "name": "Pickled Unyen",
-   "level": 48,
+   "level": 49,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -371,7 +371,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -396,7 +396,7 @@
   },
   {
    "name": "Zervi Grimveil",
-   "level": 41,
+   "level": 42,
    "class": "Rogue",
    "classFile": "ROGUE",
    "rank": "Member",
@@ -431,7 +431,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": "Large Joseph"
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Large Joseph"
   },
   {
@@ -461,7 +461,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
@@ -476,7 +476,7 @@
   },
   {
    "name": "Lagertha Bowsmaiden",
-   "level": 48,
+   "level": 49,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -501,7 +501,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": "Large Joseph"
   },
   {
@@ -511,7 +511,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Large Joseph"
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 7,
+   "days": 8,
    "main": "Vatic Cane"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -581,7 +581,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 10,
+   "days": 0,
    "main": "Vatic Cane"
   },
   {
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -629,18 +629,18 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 1101,
-   "mobs": 19535
+   "hk": 1103,
+   "mobs": 19590
   },
   {
    "name": "Pork Likeorc",
    "hk": 994,
-   "mobs": 12975
+   "mobs": 13001
   },
   {
    "name": "Ahyon Totempåle",
-   "hk": 580,
-   "mobs": 22835
+   "hk": 744,
+   "mobs": 23735
   },
   {
    "name": "Zervi Grimveil",
@@ -650,7 +650,7 @@
   {
    "name": "Wongo Wongo",
    "hk": 125,
-   "mobs": 13875
+   "mobs": 13879
   },
   {
    "name": "Kazo Pets",
@@ -660,7 +660,12 @@
   {
    "name": "Vatic Cane",
    "hk": 70,
-   "mobs": 10038
+   "mobs": 10121
+  },
+  {
+   "name": "Aders War",
+   "hk": 63,
+   "mobs": 15631
   },
   {
    "name": "Farseer Tedd",
@@ -680,7 +685,7 @@
   {
    "name": "Large Joseph",
    "hk": 42,
-   "mobs": 13254
+   "mobs": 13484
   },
   {
    "name": "Oil Winterborne",
@@ -698,6 +703,11 @@
    "mobs": 2861
   },
   {
+   "name": "Kazo Lights",
+   "hk": 2,
+   "mobs": 1573
+  },
+  {
    "name": "Viking Oil",
    "hk": 2,
    "mobs": 2712
@@ -710,7 +720,7 @@
   {
    "name": "Ashano Julzara",
    "hk": 0,
-   "mobs": 494
+   "mobs": 867
   },
   {
    "name": "Blitz Craig",
@@ -741,11 +751,6 @@
    "name": "Jentaka Longtusk",
    "hk": 0,
    "mobs": 0
-  },
-  {
-   "name": "Kazo Lights",
-   "hk": 0,
-   "mobs": 1145
   },
   {
    "name": "Lawn Mooèr",
@@ -794,37 +799,41 @@
   }
  ],
  "totals": {
-  "hk": 3372,
-  "mobs": 159933,
-  "chars": 33
+  "hk": 3603,
+  "mobs": 177663,
+  "chars": 34
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 1101,
-  "mobs": 19535
+  "hk": 1103,
+  "mobs": 19590
  },
  "week": {
   "resetAt": 1796799600,
   "top": [
    {
     "name": "Ahyon Totempåle",
-    "gain": 342
+    "gain": 506
    },
    {
     "name": "Pork Likeorc",
     "gain": 15
    },
    {
+    "name": "Free Melly",
+    "gain": 9
+   },
+   {
     "name": "Large Joseph",
     "gain": 8
    },
    {
-    "name": "Free Melly",
-    "gain": 7
-   },
-   {
     "name": "Kazo Pets",
     "gain": 4
+   },
+   {
+    "name": "Kazo Lights",
+    "gain": 2
    },
    {
     "name": "Viking Oil",
@@ -843,7 +852,7 @@
     "gain": 1
    }
   ],
-  "count": 9,
+  "count": 10,
   "lastWeek": {
    "name": "Pork Likeorc",
    "gain": 680
@@ -868,6 +877,12 @@
      "recipes": 18
     },
     {
+     "name": "Wongo Wongo",
+     "rank": 286,
+     "max": 300,
+     "recipes": 46
+    },
+    {
      "name": "Hoofstomp Sunstrider",
      "rank": 150,
      "max": 150
@@ -890,10 +905,15 @@
      "recipes": 101
     },
     {
+     "name": "Aders War",
+     "rank": 255,
+     "max": 300
+    },
+    {
      "name": "Large Joseph",
-     "rank": 225,
-     "max": 225,
-     "recipes": 58
+     "rank": 237,
+     "max": 300,
+     "recipes": 61
     },
     {
      "name": "Kazo Lights",
@@ -957,7 +977,7 @@
      "name": "Pork Likeorc",
      "rank": 300,
      "max": 300,
-     "recipes": 0
+     "recipes": 53
     },
     {
      "name": "Clane Stocious",
