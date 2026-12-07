@@ -1,6 +1,6 @@
 {
- "generated": 1796629910,
- "snapshotAt": 1796629902,
+ "generated": 1796653765,
+ "snapshotAt": 1796653376,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -76,12 +76,12 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 43,
+   "level": 44,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 16,
+   "days": 17,
    "main": null
   },
   {
@@ -211,12 +211,12 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 5,
+   "days": 6,
    "main": "Large Joseph"
   },
   {
    "name": "Heliga Heman",
-   "level": 51,
+   "level": 53,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -311,7 +311,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 29,
+   "days": 30,
    "main": null
   },
   {
@@ -371,7 +371,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -431,7 +431,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": "Large Joseph"
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": "Large Joseph"
   },
   {
@@ -501,7 +501,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": "Large Joseph"
   },
   {
@@ -536,7 +536,7 @@
   },
   {
    "name": "Ojiisan Lonewolf",
-   "level": 34,
+   "level": 35,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -601,7 +601,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -635,7 +635,7 @@
   {
    "name": "Pork Likeorc",
    "hk": 995,
-   "mobs": 13119
+   "mobs": 14006
   },
   {
    "name": "Ahyon Totempåle",
@@ -650,12 +650,17 @@
   {
    "name": "Wongo Wongo",
    "hk": 125,
-   "mobs": 13939
+   "mobs": 13945
   },
   {
    "name": "Kazo Pets",
    "hk": 90,
    "mobs": 10617
+  },
+  {
+   "name": "Large Joseph",
+   "hk": 86,
+   "mobs": 14127
   },
   {
    "name": "Vatic Cane",
@@ -665,7 +670,7 @@
   {
    "name": "Aders War",
    "hk": 63,
-   "mobs": 16261
+   "mobs": 16399
   },
   {
    "name": "Farseer Tedd",
@@ -674,18 +679,13 @@
   },
   {
    "name": "Scvotwo Treant",
-   "hk": 54,
-   "mobs": 5710
+   "hk": 55,
+   "mobs": 6030
   },
   {
    "name": "Serenia Malcador",
    "hk": 51,
-   "mobs": 11826
-  },
-  {
-   "name": "Large Joseph",
-   "hk": 42,
-   "mobs": 13769
+   "mobs": 11932
   },
   {
    "name": "Oil Winterborne",
@@ -799,8 +799,8 @@
   }
  ],
  "totals": {
-  "hk": 3607,
-  "mobs": 180814,
+  "hk": 3652,
+  "mobs": 182629,
   "chars": 34
  },
  "eliteSoldier": {
@@ -816,16 +816,16 @@
     "gain": 506
    },
    {
+    "name": "Large Joseph",
+    "gain": 52
+   },
+   {
     "name": "Pork Likeorc",
     "gain": 16
    },
    {
     "name": "Free Melly",
     "gain": 9
-   },
-   {
-    "name": "Large Joseph",
-    "gain": 8
    },
    {
     "name": "Kazo Pets",
@@ -840,16 +840,16 @@
     "gain": 2
    },
    {
+    "name": "Scvotwo Treant",
+    "gain": 2
+   },
+   {
     "name": "Viking Oil",
     "gain": 2
    },
    {
     "name": "Wongo Wongo",
     "gain": 2
-   },
-   {
-    "name": "Scvotwo Treant",
-    "gain": 1
    }
   ],
   "count": 10,
@@ -900,9 +900,9 @@
    "crafters": [
     {
      "name": "Serenia Malcador",
-     "rank": 260,
+     "rank": 263,
      "max": 300,
-     "recipes": 101
+     "recipes": 102
     },
     {
      "name": "Aders War",
@@ -940,22 +940,27 @@
    "profession": "Enchanting",
    "crafters": [
     {
+     "name": "Ashano Julzara",
+     "rank": 225,
+     "max": 225,
+     "recipes": 42
+    },
+    {
      "name": "Vatic Cane",
      "rank": 225,
      "max": 225,
      "recipes": 54
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 150,
-     "max": 150,
-     "recipes": 25
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 12
+    },
+    {
+     "name": "Vasoplegic Doom",
+     "rank": 27,
+     "max": 75
     },
     {
      "name": "Oily Winterborne",
@@ -1046,9 +1051,9 @@
    "crafters": [
     {
      "name": "Ashano Julzara",
-     "rank": 180,
+     "rank": 225,
      "max": 225,
-     "recipes": 56
+     "recipes": 62
     },
     {
      "name": "Cigarette Coffee",
@@ -1067,6 +1072,12 @@
      "rank": 150,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Vasoplegic Doom",
+     "rank": 65,
+     "max": 75,
+     "recipes": 26
     },
     {
      "name": "Free Melly",
