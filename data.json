@@ -1,6 +1,6 @@
 {
- "generated": 1796597714,
- "snapshotAt": 1796597708,
+ "generated": 1796629910,
+ "snapshotAt": 1796629902,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -301,7 +301,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -401,7 +401,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -461,7 +461,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 0,
    "main": null
   },
   {
@@ -491,7 +491,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -511,7 +511,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 8,
+   "days": 9,
    "main": "Vatic Cane"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -685,7 +685,7 @@
   {
    "name": "Large Joseph",
    "hk": 42,
-   "mobs": 13698
+   "mobs": 13769
   },
   {
    "name": "Oil Winterborne",
@@ -765,7 +765,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 406
+   "mobs": 426
   },
   {
    "name": "Nightcrowler Felfury",
@@ -800,7 +800,7 @@
  ],
  "totals": {
   "hk": 3607,
-  "mobs": 180723,
+  "mobs": 180814,
   "chars": 34
  },
  "eliteSoldier": {
@@ -912,7 +912,7 @@
     },
     {
      "name": "Large Joseph",
-     "rank": 237,
+     "rank": 239,
      "max": 300,
      "recipes": 61
     },
