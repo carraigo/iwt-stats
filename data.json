@@ -1,6 +1,6 @@
 {
- "generated": 1796715901,
- "snapshotAt": 1796715833,
+ "generated": 1796744779,
+ "snapshotAt": 1796744771,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -21,7 +21,7 @@
    "classFile": "PRIEST",
    "rank": "Officer",
    "rankIndex": 1,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -76,7 +76,7 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 45,
+   "level": 47,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
@@ -121,7 +121,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 17,
+   "days": 18,
    "main": null
   },
   {
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": "Vatic Cane"
   },
   {
@@ -181,7 +181,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 29,
+   "days": 30,
    "main": null
   },
   {
@@ -211,12 +211,12 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 6,
+   "days": 7,
    "main": "Large Joseph"
   },
   {
    "name": "Heliga Heman",
-   "level": 56,
+   "level": 57,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Member",
@@ -311,7 +311,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 30,
+   "days": 31,
    "main": null
   },
   {
@@ -371,7 +371,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -411,7 +411,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -431,7 +431,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": "Large Joseph"
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 8,
+   "days": 9,
    "main": null
   },
   {
@@ -451,7 +451,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": "Large Joseph"
   },
   {
@@ -501,7 +501,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 7,
    "main": "Large Joseph"
   },
   {
@@ -581,7 +581,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Vatic Cane"
   },
   {
@@ -591,7 +591,7 @@
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -629,23 +629,23 @@
  "kills": [
   {
    "name": "Free Melly",
-   "hk": 1104,
-   "mobs": 20880
+   "hk": 1105,
+   "mobs": 20965
   },
   {
    "name": "Pork Likeorc",
    "hk": 995,
-   "mobs": 14123
+   "mobs": 14155
   },
   {
    "name": "Ahyon Totempåle",
    "hk": 744,
-   "mobs": 24697
+   "mobs": 25296
   },
   {
    "name": "Large Joseph",
    "hk": 379,
-   "mobs": 14775
+   "mobs": 14835
   },
   {
    "name": "Zervi Grimveil",
@@ -655,7 +655,7 @@
   {
    "name": "Wongo Wongo",
    "hk": 125,
-   "mobs": 13945
+   "mobs": 14671
   },
   {
    "name": "Kazo Pets",
@@ -665,7 +665,7 @@
   {
    "name": "Vatic Cane",
    "hk": 70,
-   "mobs": 10175
+   "mobs": 10238
   },
   {
    "name": "Aders War",
@@ -679,8 +679,8 @@
   },
   {
    "name": "Scvotwo Treant",
-   "hk": 55,
-   "mobs": 6296
+   "hk": 56,
+   "mobs": 6916
   },
   {
    "name": "Serenia Malcador",
@@ -695,7 +695,7 @@
   {
    "name": "Oily Starweaver",
    "hk": 14,
-   "mobs": 7176
+   "mobs": 7177
   },
   {
    "name": "Viking Oil",
@@ -720,7 +720,7 @@
   {
    "name": "Ashano Julzara",
    "hk": 0,
-   "mobs": 867
+   "mobs": 909
   },
   {
    "name": "Blitz Craig",
@@ -750,7 +750,7 @@
   {
    "name": "Jentaka Longtusk",
    "hk": 0,
-   "mobs": 63
+   "mobs": 115
   },
   {
    "name": "Lawn Mooèr",
@@ -795,18 +795,18 @@
   {
    "name": "Vasoplegic Doom",
    "hk": 0,
-   "mobs": 151
+   "mobs": 180
   }
  ],
  "totals": {
-  "hk": 3953,
-  "mobs": 186035,
+  "hk": 3955,
+  "mobs": 188344,
   "chars": 34
  },
  "eliteSoldier": {
   "name": "Free Melly",
-  "hk": 1104,
-  "mobs": 20880
+  "hk": 1105,
+  "mobs": 20965
  },
  "week": {
   "resetAt": 1796799600,
@@ -825,7 +825,7 @@
    },
    {
     "name": "Free Melly",
-    "gain": 10
+    "gain": 11
    },
    {
     "name": "Aders War",
@@ -840,15 +840,15 @@
     "gain": 4
    },
    {
+    "name": "Scvotwo Treant",
+    "gain": 3
+   },
+   {
     "name": "Viking Oil",
     "gain": 3
    },
    {
     "name": "Kazo Lights",
-    "gain": 2
-   },
-   {
-    "name": "Scvotwo Treant",
     "gain": 2
    }
   ],
@@ -874,13 +874,13 @@
      "name": "Free Melly",
      "rank": 300,
      "max": 300,
-     "recipes": 18
+     "recipes": 19
     },
     {
      "name": "Wongo Wongo",
      "rank": 286,
      "max": 300,
-     "recipes": 46
+     "recipes": 47
     },
     {
      "name": "Hoofstomp Sunstrider",
@@ -912,9 +912,9 @@
     },
     {
      "name": "Large Joseph",
-     "rank": 239,
+     "rank": 245,
      "max": 300,
-     "recipes": 61
+     "recipes": 62
     },
     {
      "name": "Kazo Lights",
@@ -940,16 +940,16 @@
    "profession": "Enchanting",
    "crafters": [
     {
-     "name": "Ashano Julzara",
-     "rank": 225,
-     "max": 225,
-     "recipes": 42
-    },
-    {
      "name": "Vatic Cane",
      "rank": 225,
      "max": 225,
      "recipes": 54
+    },
+    {
+     "name": "Ashano Julzara",
+     "rank": 225,
+     "max": 225,
+     "recipes": 44
     },
     {
      "name": "Magia Musculorum",
@@ -1017,9 +1017,9 @@
     },
     {
      "name": "Scvotwo Treant",
-     "rank": 184,
+     "rank": 190,
      "max": 225,
-     "recipes": 82
+     "recipes": 83
     },
     {
      "name": "Oily Starweaver",
@@ -1038,6 +1038,12 @@
      "rank": 95,
      "max": 150,
      "recipes": 23
+    },
+    {
+     "name": "Jentaka Longtusk",
+     "rank": 32,
+     "max": 75,
+     "recipes": 6
     },
     {
      "name": "Skelli Tony",
@@ -1076,7 +1082,7 @@
     },
     {
      "name": "Vasoplegic Doom",
-     "rank": 65,
+     "rank": 70,
      "max": 75,
      "recipes": 32
     },
