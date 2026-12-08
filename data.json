@@ -1,6 +1,6 @@
 {
- "generated": 1796683345,
- "snapshotAt": 1796683338,
+ "generated": 1796715901,
+ "snapshotAt": 1796715833,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -121,7 +121,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -301,7 +301,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -401,7 +401,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -461,12 +461,12 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
    "name": "Jentaka Longtusk",
-   "level": 4,
+   "level": 6,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -491,7 +491,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -536,7 +536,7 @@
   },
   {
    "name": "Ojiisan Lonewolf",
-   "level": 35,
+   "level": 36,
    "class": "Hunter",
    "classFile": "HUNTER",
    "rank": "Initiate",
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 9,
+   "days": 10,
    "main": "Vatic Cane"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -596,7 +596,7 @@
   },
   {
    "name": "Vasoplegic Doom",
-   "level": 7,
+   "level": 8,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Initiate",
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -644,8 +644,8 @@
   },
   {
    "name": "Large Joseph",
-   "hk": 331,
-   "mobs": 14568
+   "hk": 379,
+   "mobs": 14775
   },
   {
    "name": "Zervi Grimveil",
@@ -680,7 +680,7 @@
   {
    "name": "Scvotwo Treant",
    "hk": 55,
-   "mobs": 6200
+   "mobs": 6296
   },
   {
    "name": "Serenia Malcador",
@@ -795,12 +795,12 @@
   {
    "name": "Vasoplegic Doom",
    "hk": 0,
-   "mobs": 114
+   "mobs": 151
   }
  ],
  "totals": {
-  "hk": 3905,
-  "mobs": 185695,
+  "hk": 3953,
+  "mobs": 186035,
   "chars": 34
  },
  "eliteSoldier": {
@@ -817,7 +817,7 @@
    },
    {
     "name": "Large Joseph",
-    "gain": 297
+    "gain": 345
    },
    {
     "name": "Pork Likeorc",
@@ -1063,16 +1063,16 @@
      "recipes": 46
     },
     {
-     "name": "Magia Musculorum",
-     "rank": 150,
-     "max": 150,
-     "recipes": 55
-    },
-    {
      "name": "Oily Winterborne",
      "rank": 150,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Magia Musculorum",
+     "rank": 150,
+     "max": 150,
+     "recipes": 55
     },
     {
      "name": "Vasoplegic Doom",
