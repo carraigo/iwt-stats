@@ -1,6 +1,6 @@
 {
- "generated": 1796771315,
- "snapshotAt": 1796771307,
+ "generated": 1796803196,
+ "snapshotAt": 1796800318,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -116,7 +116,7 @@
   },
   {
    "name": "Ashano Julzara",
-   "level": 22,
+   "level": 23,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Member",
@@ -251,7 +251,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": "Kazo Pets"
   },
   {
@@ -311,7 +311,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -411,7 +411,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -471,7 +471,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -481,7 +481,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -491,7 +491,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -551,7 +551,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 0,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 10,
+   "days": 11,
    "main": "Vatic Cane"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -601,7 +601,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -645,7 +645,7 @@
   {
    "name": "Large Joseph",
    "hk": 379,
-   "mobs": 15129
+   "mobs": 15245
   },
   {
    "name": "Zervi Grimveil",
@@ -710,7 +710,7 @@
   {
    "name": "Kazo Lights",
    "hk": 2,
-   "mobs": 1634
+   "mobs": 1637
   },
   {
    "name": "Clane Stocious",
@@ -800,7 +800,7 @@
  ],
  "totals": {
   "hk": 3969,
-  "mobs": 192000,
+  "mobs": 192119,
   "chars": 34
  },
  "eliteSoldier": {
@@ -809,60 +809,25 @@
   "mobs": 21455
  },
  "week": {
-  "resetAt": 1796799600,
-  "top": [
-   {
-    "name": "Ahyon Totempåle",
-    "gain": 506
-   },
-   {
-    "name": "Large Joseph",
-    "gain": 345
-   },
-   {
-    "name": "Free Melly",
-    "gain": 21
-   },
-   {
-    "name": "Pork Likeorc",
-    "gain": 16
-   },
-   {
-    "name": "Aders War",
-    "gain": 6
-   },
-   {
-    "name": "Kazo Pets",
-    "gain": 5
-   },
-   {
-    "name": "Oily Starweaver",
-    "gain": 4
-   },
-   {
-    "name": "Wongo Wongo",
-    "gain": 4
-   },
-   {
-    "name": "Scvotwo Treant",
-    "gain": 3
-   },
-   {
-    "name": "Viking Oil",
-    "gain": 3
-   }
-  ],
-  "count": 11,
+  "resetAt": 1797404400,
+  "top": [],
+  "count": 0,
   "lastWeek": {
-   "name": "Pork Likeorc",
-   "gain": 680
+   "name": "Ahyon Totempåle",
+   "gain": 506
   },
   "past": [
+   {
+    "week": 2970,
+    "name": "Ahyon Totempåle",
+    "gain": 506,
+    "weeksAgo": 1
+   },
    {
     "week": 2969,
     "name": "Pork Likeorc",
     "gain": 680,
-    "weeksAgo": 1
+    "weeksAgo": 2
    }
   ]
  },
@@ -952,16 +917,16 @@
      "recipes": 54
     },
     {
-     "name": "Oily Winterborne",
-     "rank": 150,
-     "max": 150,
-     "recipes": 16
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 12
+    },
+    {
+     "name": "Oily Winterborne",
+     "rank": 150,
+     "max": 150,
+     "recipes": 16
     },
     {
      "name": "Vasoplegic Doom",
@@ -1069,16 +1034,16 @@
      "recipes": 46
     },
     {
-     "name": "Oily Winterborne",
-     "rank": 150,
-     "max": 150,
-     "recipes": 16
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 55
+    },
+    {
+     "name": "Oily Winterborne",
+     "rank": 150,
+     "max": 150,
+     "recipes": 16
     },
     {
      "name": "Vasoplegic Doom",
