@@ -289,18 +289,16 @@ function render(d) {
 }
 
 // ---- Diagnostics reports: "IWT2." + base64(JSON) + "." + Adler-32 + "." + seal (older: "IWT1.", no seal) ----
-// The Adler-32 catches copy mistakes; the seal (same sums as the addon's Report.Seal) shows hand edits.
 const REPO = "https://github.com/carraigo/issues-with-tissues";
 function adler32(bytes) { let a = 1, b = 0; for (const x of bytes) { a = (a + x) % 65521; b = (b + a) % 65521; }
   return b.toString(16).padStart(4, "0") + a.toString(16).padStart(4, "0"); }
-const SEAL_KEY = "IwT:soft-tissue:2b7f9e41c3";
-function seal(bytes) {
-  const key = new TextEncoder().encode(SEAL_KEY), kn = key.length;
-  return [[48271, 2147483647, 19], [40692, 2147483399, 77]].map(([mult, mod, start], li) => {
-    let h = start;
-    for (let i = 0; i < kn; i++) h = (h * mult + key[i] * 256 + li + 1) % mod;
-    for (let i = 0; i < bytes.length; i++) h = (h * mult + bytes[i] * 256 + key[i % kn]) % mod;
-    for (let i = 0; i < kn; i++) h = (h * mult + key[i]) % mod;
+const T = [87, 123, 210, 247, 31, 64, 55, 90, 132, 170, 199, 239, 19, 103, 92, 133, 171, 204, 246, 73, 60, 99, 133, 173, 207, 35];
+function tail(bytes) {
+  const k = T.map((n, i) => ((n - 37 * (i + 1)) % 256 + 256) % 256), kn = k.length;
+  return [[48271, 2147483647, 19], [40692, 2147483399, 77]].map(([m, p, h], li) => {
+    for (let i = 0; i < kn; i++) h = (h * m + k[i] * 256 + li + 1) % p;
+    for (let i = 0; i < bytes.length; i++) h = (h * m + bytes[i] * 256 + k[i % kn]) % p;
+    for (let i = 0; i < kn; i++) h = (h * m + k[i]) % p;
     return h.toString(16).padStart(8, "0");
   }).join("");
 }
@@ -309,7 +307,7 @@ function decodeReport(text) {
   const m = text.replace(/\s+/g, "").match(/^IWT([12])\.([A-Za-z0-9+/=]+)\.([0-9a-f]{8})(?:\.([0-9a-f]{16}))?$/);
   if (!m || (m[1] === "2") !== !!m[4]) throw new Error("That doesn't look like a report. It should start with IWT. Copy it again from /iwt report.");
   const bytes = Uint8Array.from(atob(m[2]), c => c.charCodeAt(0));
-  const sealed = m[4] ? seal(bytes) === m[4] : null;
+  const sealed = m[4] ? tail(bytes) === m[4] : null;
   if (adler32(bytes) !== m[3] && sealed !== false) throw new Error("The report got cut off or changed while copying. Copy it again from /iwt report.");
   const r = JSON.parse(new TextDecoder().decode(bytes));
   // A report made by a sealing addon (v2+) passed off as an old unsealed one: edited too.
