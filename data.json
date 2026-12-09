@@ -1,6 +1,6 @@
 {
- "generated": 1796803196,
- "snapshotAt": 1796800318,
+ "generated": 1796816740,
+ "snapshotAt": 1796816626,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -16,7 +16,7 @@
   },
   {
    "name": "Vatic Cane",
-   "level": 53,
+   "level": 54,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Officer",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 18,
+   "days": 19,
    "main": null
   },
   {
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 0,
    "main": "Vatic Cane"
   },
   {
@@ -211,7 +211,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 7,
+   "days": 8,
    "main": "Large Joseph"
   },
   {
@@ -246,7 +246,7 @@
   },
   {
    "name": "Kazo Lights",
-   "level": 25,
+   "level": 26,
    "class": "Paladin",
    "classFile": "PALADIN",
    "rank": "Member",
@@ -381,7 +381,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 7,
+   "days": 8,
    "main": "Large Joseph"
   },
   {
@@ -501,7 +501,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 7,
+   "days": 8,
    "main": "Large Joseph"
   },
   {
@@ -644,8 +644,8 @@
   },
   {
    "name": "Large Joseph",
-   "hk": 379,
-   "mobs": 15245
+   "hk": 384,
+   "mobs": 15372
   },
   {
    "name": "Zervi Grimveil",
@@ -655,17 +655,17 @@
   {
    "name": "Wongo Wongo",
    "hk": 127,
-   "mobs": 15712
+   "mobs": 15856
   },
   {
    "name": "Kazo Pets",
    "hk": 91,
-   "mobs": 11184
+   "mobs": 11411
   },
   {
    "name": "Vatic Cane",
    "hk": 71,
-   "mobs": 10557
+   "mobs": 10789
   },
   {
    "name": "Aders War",
@@ -680,7 +680,7 @@
   {
    "name": "Scvotwo Treant",
    "hk": 56,
-   "mobs": 6916
+   "mobs": 7160
   },
   {
    "name": "Serenia Malcador",
@@ -710,7 +710,7 @@
   {
    "name": "Kazo Lights",
    "hk": 2,
-   "mobs": 1637
+   "mobs": 1787
   },
   {
    "name": "Clane Stocious",
@@ -799,8 +799,8 @@
   }
  ],
  "totals": {
-  "hk": 3969,
-  "mobs": 192119,
+  "hk": 3974,
+  "mobs": 193243,
   "chars": 34
  },
  "eliteSoldier": {
@@ -810,8 +810,13 @@
  },
  "week": {
   "resetAt": 1797404400,
-  "top": [],
-  "count": 0,
+  "top": [
+   {
+    "name": "Large Joseph",
+    "gain": 5
+   }
+  ],
+  "count": 1,
   "lastWeek": {
    "name": "Ahyon Totempåle",
    "gain": 506
@@ -879,7 +884,7 @@
      "name": "Large Joseph",
      "rank": 245,
      "max": 300,
-     "recipes": 63
+     "recipes": 64
     },
     {
      "name": "Kazo Lights",
@@ -917,16 +922,16 @@
      "recipes": 54
     },
     {
-     "name": "Magia Musculorum",
-     "rank": 150,
-     "max": 150,
-     "recipes": 12
-    },
-    {
      "name": "Oily Winterborne",
      "rank": 150,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Magia Musculorum",
+     "rank": 150,
+     "max": 150,
+     "recipes": 12
     },
     {
      "name": "Vasoplegic Doom",
@@ -1034,16 +1039,16 @@
      "recipes": 46
     },
     {
-     "name": "Magia Musculorum",
-     "rank": 150,
-     "max": 150,
-     "recipes": 55
-    },
-    {
      "name": "Oily Winterborne",
      "rank": 150,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Magia Musculorum",
+     "rank": 150,
+     "max": 150,
+     "recipes": 55
     },
     {
      "name": "Vasoplegic Doom",
