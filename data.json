@@ -1,6 +1,6 @@
 {
- "generated": 1796854170,
- "snapshotAt": 1796854055,
+ "generated": 1796888731,
+ "snapshotAt": 1796885600,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -11,7 +11,7 @@
    "classFile": "HUNTER",
    "rank": "Officer",
    "rankIndex": 1,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "name": "Ashano Julzara",
-   "level": 25,
+   "level": 27,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Member",
@@ -311,7 +311,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -411,7 +411,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -471,7 +471,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -481,7 +481,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -491,7 +491,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 11,
+   "days": 12,
    "main": "Vatic Cane"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 0,
    "main": null
   },
   {
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -645,7 +645,7 @@
   {
    "name": "Large Joseph",
    "hk": 386,
-   "mobs": 15428
+   "mobs": 15559
   },
   {
    "name": "Zervi Grimveil",
@@ -800,12 +800,12 @@
   {
    "name": "Vasoplegic Doom",
    "hk": 0,
-   "mobs": 191
+   "mobs": 233
   }
  ],
  "totals": {
   "hk": 4090,
-  "mobs": 213315,
+  "mobs": 213488,
   "chars": 35
  },
  "eliteSoldier": {
@@ -949,22 +949,16 @@
      "recipes": 79
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 225,
-     "max": 225,
-     "recipes": 44
-    },
-    {
      "name": "Vatic Cane",
      "rank": 225,
      "max": 225,
      "recipes": 54
     },
     {
-     "name": "Oily Winterborne",
-     "rank": 150,
-     "max": 150,
-     "recipes": 16
+     "name": "Ashano Julzara",
+     "rank": 225,
+     "max": 225,
+     "recipes": 44
     },
     {
      "name": "Magia Musculorum",
@@ -973,8 +967,14 @@
      "recipes": 12
     },
     {
+     "name": "Oily Winterborne",
+     "rank": 150,
+     "max": 150,
+     "recipes": 16
+    },
+    {
      "name": "Vasoplegic Doom",
-     "rank": 29,
+     "rank": 32,
      "max": 75,
      "recipes": 8
     },
@@ -1084,16 +1084,16 @@
      "recipes": 46
     },
     {
-     "name": "Oily Winterborne",
-     "rank": 150,
-     "max": 150,
-     "recipes": 17
-    },
-    {
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
      "recipes": 55
+    },
+    {
+     "name": "Oily Winterborne",
+     "rank": 150,
+     "max": 150,
+     "recipes": 17
     },
     {
      "name": "Vasoplegic Doom",
