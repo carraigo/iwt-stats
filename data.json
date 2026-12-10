@@ -1,6 +1,6 @@
 {
- "generated": 1796888731,
- "snapshotAt": 1796885600,
+ "generated": 1796902529,
+ "snapshotAt": 1796902521,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -76,7 +76,7 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 48,
+   "level": 49,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 19,
+   "days": 20,
    "main": null
   },
   {
@@ -381,7 +381,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -506,12 +506,12 @@
   },
   {
    "name": "Magia Musculorum",
-   "level": 13,
+   "level": 14,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
@@ -526,7 +526,7 @@
   },
   {
    "name": "Oily Winterborne",
-   "level": 20,
+   "level": 21,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
@@ -596,7 +596,7 @@
   },
   {
    "name": "Vasoplegic Doom",
-   "level": 9,
+   "level": 10,
    "class": "Warlock",
    "classFile": "WARLOCK",
    "rank": "Initiate",
@@ -645,7 +645,7 @@
   {
    "name": "Large Joseph",
    "hk": 386,
-   "mobs": 15559
+   "mobs": 15615
   },
   {
    "name": "Zervi Grimveil",
@@ -655,7 +655,7 @@
   {
    "name": "Wongo Wongo",
    "hk": 133,
-   "mobs": 16414
+   "mobs": 16417
   },
   {
    "name": "Kazo Pets",
@@ -670,12 +670,12 @@
   {
    "name": "Aders War",
    "hk": 78,
-   "mobs": 18929
+   "mobs": 18971
   },
   {
    "name": "Vatic Cane",
    "hk": 73,
-   "mobs": 10849
+   "mobs": 10894
   },
   {
    "name": "Farseer Tedd",
@@ -685,7 +685,7 @@
   {
    "name": "Scvotwo Treant",
    "hk": 56,
-   "mobs": 7319
+   "mobs": 7491
   },
   {
    "name": "Serenia Malcador",
@@ -718,14 +718,14 @@
    "mobs": 2861
   },
   {
+   "name": "Ashano Julzara",
+   "hk": 1,
+   "mobs": 1796
+  },
+  {
    "name": "Clane Stocious",
    "hk": 1,
    "mobs": 469
-  },
-  {
-   "name": "Ashano Julzara",
-   "hk": 0,
-   "mobs": 1477
   },
   {
    "name": "Blitz Craig",
@@ -770,7 +770,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 426
+   "mobs": 445
   },
   {
    "name": "Nightcrowler Felfury",
@@ -780,7 +780,7 @@
   {
    "name": "Oily Winterborne",
    "hk": 0,
-   "mobs": 1173
+   "mobs": 1401
   },
   {
    "name": "Skelli Tony",
@@ -800,12 +800,12 @@
   {
    "name": "Vasoplegic Doom",
    "hk": 0,
-   "mobs": 233
+   "mobs": 237
   }
  ],
  "totals": {
-  "hk": 4090,
-  "mobs": 213488,
+  "hk": 4091,
+  "mobs": 214376,
   "chars": 35
  },
  "eliteSoldier": {
@@ -841,6 +841,10 @@
     "gain": 2
    },
    {
+    "name": "Ashano Julzara",
+    "gain": 1
+   },
+   {
     "name": "Kazo Lights",
     "gain": 1
    },
@@ -849,7 +853,7 @@
     "gain": 1
    }
   ],
-  "count": 8,
+  "count": 9,
   "lastWeek": {
    "name": "Ahyon Totempåle",
    "gain": 506
@@ -905,7 +909,7 @@
      "name": "Serenia Malcador",
      "rank": 265,
      "max": 300,
-     "recipes": 104
+     "recipes": 106
     },
     {
      "name": "Aders War",
@@ -944,7 +948,7 @@
    "crafters": [
     {
      "name": "Drakir Felmaw",
-     "rank": 265,
+     "rank": 266,
      "max": 300,
      "recipes": 79
     },
@@ -974,7 +978,7 @@
     },
     {
      "name": "Vasoplegic Doom",
-     "rank": 32,
+     "rank": 33,
      "max": 75,
      "recipes": 8
     },
@@ -1005,7 +1009,7 @@
      "name": "Sorin Lupercal",
      "rank": 150,
      "max": 150,
-     "recipes": 17
+     "recipes": 18
     }
    ]
   },
@@ -1028,7 +1032,7 @@
      "name": "Scvotwo Treant",
      "rank": 190,
      "max": 225,
-     "recipes": 83
+     "recipes": 84
     },
     {
      "name": "Oily Starweaver",
@@ -1067,7 +1071,7 @@
    "crafters": [
     {
      "name": "Drakir Felmaw",
-     "rank": 238,
+     "rank": 248,
      "max": 300,
      "recipes": 129
     },
@@ -1087,7 +1091,7 @@
      "name": "Magia Musculorum",
      "rank": 150,
      "max": 150,
-     "recipes": 55
+     "recipes": 56
     },
     {
      "name": "Oily Winterborne",
@@ -1115,11 +1119,11 @@
   "title": "Guild Bank",
   "target": 1000000,
   "owner": "Large Joseph",
-  "total": 1020000,
+  "total": 1040000,
   "givers": [
    {
     "name": "Large Joseph",
-    "copper": 1000000
+    "copper": 1020000
    },
    {
     "name": "Ahyon Totempåle",
