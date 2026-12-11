@@ -1,6 +1,6 @@
 {
- "generated": 1796941333,
- "snapshotAt": 1796941150,
+ "generated": 1796975234,
+ "snapshotAt": 1796975229,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -16,7 +16,7 @@
   },
   {
    "name": "Vatic Cane",
-   "level": 55,
+   "level": 56,
    "class": "Priest",
    "classFile": "PRIEST",
    "rank": "Officer",
@@ -161,7 +161,7 @@
    "classFile": "MAGE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": "Vatic Cane"
   },
   {
@@ -311,7 +311,7 @@
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -341,7 +341,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -411,7 +411,7 @@
    "classFile": "ROGUE",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -461,7 +461,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 6,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
@@ -471,7 +471,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -481,7 +481,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 2,
+   "days": 3,
    "main": null
   },
   {
@@ -491,7 +491,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -551,7 +551,7 @@
    "classFile": "PRIEST",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -561,7 +561,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 12,
+   "days": 13,
    "main": "Vatic Cane"
   },
   {
@@ -571,7 +571,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -601,7 +601,7 @@
    "classFile": "WARLOCK",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -611,7 +611,7 @@
    "classFile": "HUNTER",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -645,7 +645,7 @@
   {
    "name": "Large Joseph",
    "hk": 386,
-   "mobs": 15815
+   "mobs": 15862
   },
   {
    "name": "Zervi Grimveil",
@@ -725,7 +725,7 @@
   {
    "name": "Clane Stocious",
    "hk": 1,
-   "mobs": 469
+   "mobs": 471
   },
   {
    "name": "Blitz Craig",
@@ -805,7 +805,7 @@
  ],
  "totals": {
   "hk": 4112,
-  "mobs": 217016,
+  "mobs": 217065,
   "chars": 35
  },
  "eliteSoldier": {
@@ -957,16 +957,16 @@
      "recipes": 81
     },
     {
-     "name": "Ashano Julzara",
-     "rank": 225,
-     "max": 225,
-     "recipes": 44
-    },
-    {
      "name": "Vatic Cane",
      "rank": 225,
      "max": 225,
      "recipes": 54
+    },
+    {
+     "name": "Ashano Julzara",
+     "rank": 225,
+     "max": 225,
+     "recipes": 44
     },
     {
      "name": "Oily Winterborne",
@@ -1120,20 +1120,11 @@
  ],
  "polls": [],
  "donations": {
-  "title": "Guild Bank",
-  "target": 1000000,
+  "title": "GBANK TAB 2",
+  "target": 2500000,
   "owner": "Large Joseph",
-  "total": 1040000,
-  "givers": [
-   {
-    "name": "Large Joseph",
-    "copper": 1020000
-   },
-   {
-    "name": "Ahyon Totempåle",
-    "copper": 20000
-   }
-  ]
+  "total": 0,
+  "givers": []
  },
  "loot": []
 }
