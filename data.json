@@ -1,6 +1,6 @@
 {
- "generated": 1796975234,
- "snapshotAt": 1796975229,
+ "generated": 1796992866,
+ "snapshotAt": 1796992857,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -76,7 +76,7 @@
   },
   {
    "name": "Scvotwo Treant",
-   "level": 49,
+   "level": 50,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Veteran",
@@ -151,7 +151,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 20,
+   "days": 21,
    "main": null
   },
   {
@@ -206,12 +206,12 @@
   },
   {
    "name": "Helehuichiri Tenderfart",
-   "level": 7,
+   "level": 8,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 9,
+   "days": 0,
    "main": "Large Joseph"
   },
   {
@@ -241,7 +241,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -381,7 +381,7 @@
    "classFile": "WARLOCK",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 3,
+   "days": 4,
    "main": null
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "SHAMAN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 9,
+   "days": 10,
    "main": "Large Joseph"
   },
   {
@@ -501,7 +501,7 @@
    "classFile": "PALADIN",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 9,
+   "days": 10,
    "main": "Large Joseph"
   },
   {
@@ -640,12 +640,12 @@
   {
    "name": "Ahyon Totempåle",
    "hk": 746,
-   "mobs": 26957
+   "mobs": 27143
   },
   {
    "name": "Large Joseph",
-   "hk": 386,
-   "mobs": 15862
+   "hk": 387,
+   "mobs": 15910
   },
   {
    "name": "Zervi Grimveil",
@@ -655,7 +655,7 @@
   {
    "name": "Wongo Wongo",
    "hk": 136,
-   "mobs": 16548
+   "mobs": 16734
   },
   {
    "name": "Kazo Pets",
@@ -674,8 +674,8 @@
   },
   {
    "name": "Vatic Cane",
-   "hk": 76,
-   "mobs": 11126
+   "hk": 79,
+   "mobs": 11323
   },
   {
    "name": "Farseer Tedd",
@@ -685,7 +685,7 @@
   {
    "name": "Scvotwo Treant",
    "hk": 56,
-   "mobs": 7603
+   "mobs": 8379
   },
   {
    "name": "Serenia Malcador",
@@ -710,7 +710,7 @@
   {
    "name": "Viking Oil",
    "hk": 3,
-   "mobs": 3081
+   "mobs": 3202
   },
   {
    "name": "Big Oily",
@@ -720,7 +720,7 @@
   {
    "name": "Ashano Julzara",
    "hk": 1,
-   "mobs": 2019
+   "mobs": 2021
   },
   {
    "name": "Clane Stocious",
@@ -745,7 +745,7 @@
   {
    "name": "Helehuichiri Tenderfart",
    "hk": 0,
-   "mobs": 100
+   "mobs": 120
   },
   {
    "name": "Hoofstomp Sunstrider",
@@ -770,7 +770,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 445
+   "mobs": 480
   },
   {
    "name": "Nightcrowler Felfury",
@@ -804,8 +804,8 @@
   }
  ],
  "totals": {
-  "hk": 4112,
-  "mobs": 217065,
+  "hk": 4116,
+  "mobs": 218636,
   "chars": 35
  },
  "eliteSoldier": {
@@ -834,7 +834,7 @@
    },
    {
     "name": "Large Joseph",
-    "gain": 7
+    "gain": 8
    },
    {
     "name": "Ahyon Totempåle",
@@ -957,16 +957,16 @@
      "recipes": 81
     },
     {
-     "name": "Vatic Cane",
-     "rank": 225,
-     "max": 225,
-     "recipes": 54
-    },
-    {
      "name": "Ashano Julzara",
      "rank": 225,
      "max": 225,
      "recipes": 44
+    },
+    {
+     "name": "Vatic Cane",
+     "rank": 225,
+     "max": 225,
+     "recipes": 54
     },
     {
      "name": "Oily Winterborne",
