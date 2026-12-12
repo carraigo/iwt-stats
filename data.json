@@ -1,6 +1,6 @@
 {
- "generated": 1797033517,
- "snapshotAt": 1797033510,
+ "generated": 1797042821,
+ "snapshotAt": 1797042699,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -351,7 +351,7 @@
    "classFile": "PALADIN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -475,6 +475,16 @@
    "main": "Large Joseph"
   },
   {
+   "name": "Drakka Wolfheart",
+   "level": 15,
+   "class": "Hunter",
+   "classFile": "HUNTER",
+   "rank": "Initiate",
+   "rankIndex": 4,
+   "days": 0,
+   "main": null
+  },
+  {
    "name": "Hoofstomp Sunstrider",
    "level": 11,
    "class": "Warrior",
@@ -511,7 +521,7 @@
    "classFile": "DRUID",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 5,
+   "days": 6,
    "main": null
   },
   {
@@ -526,7 +536,7 @@
   },
   {
    "name": "Magia Musculorum",
-   "level": 16,
+   "level": 17,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
@@ -581,7 +591,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 13,
+   "days": 14,
    "main": "Vatic Cane"
   },
   {
@@ -591,7 +601,7 @@
    "classFile": "ROGUE",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": null
   },
   {
@@ -645,7 +655,7 @@
    "main": null
   }
  ],
- "players": 52,
+ "players": 53,
  "kills": [
   {
    "name": "Free Melly",
@@ -655,7 +665,7 @@
   {
    "name": "Pork Likeorc",
    "hk": 996,
-   "mobs": 15119
+   "mobs": 15578
   },
   {
    "name": "Ahyon Totempåle",
@@ -665,7 +675,7 @@
   {
    "name": "Large Joseph",
    "hk": 387,
-   "mobs": 15910
+   "mobs": 16367
   },
   {
    "name": "Zervi Grimveil",
@@ -690,12 +700,12 @@
   {
    "name": "Drakir Felmaw",
    "hk": 84,
-   "mobs": 14482
+   "mobs": 14490
   },
   {
    "name": "Vatic Cane",
    "hk": 79,
-   "mobs": 11354
+   "mobs": 11796
   },
   {
    "name": "Farseer Tedd",
@@ -735,7 +745,7 @@
   {
    "name": "Ashano Julzara",
    "hk": 2,
-   "mobs": 2282
+   "mobs": 2285
   },
   {
    "name": "Big Oily",
@@ -825,7 +835,7 @@
  ],
  "totals": {
   "hk": 4146,
-  "mobs": 225873,
+  "mobs": 227242,
   "chars": 35
  },
  "eliteSoldier": {
@@ -977,28 +987,28 @@
      "recipes": 81
     },
     {
-     "name": "Vatic Cane",
-     "rank": 225,
-     "max": 225,
-     "recipes": 54
-    },
-    {
      "name": "Ashano Julzara",
      "rank": 225,
      "max": 225,
      "recipes": 44
     },
     {
-     "name": "Magia Musculorum",
-     "rank": 150,
-     "max": 150,
-     "recipes": 12
+     "name": "Vatic Cane",
+     "rank": 225,
+     "max": 225,
+     "recipes": 54
     },
     {
      "name": "Oily Winterborne",
      "rank": 150,
      "max": 150,
      "recipes": 16
+    },
+    {
+     "name": "Magia Musculorum",
+     "rank": 150,
+     "max": 150,
+     "recipes": 12
     },
     {
      "name": "Vasoplegic Doom",
@@ -1112,16 +1122,16 @@
      "recipes": 46
     },
     {
-     "name": "Magia Musculorum",
-     "rank": 150,
-     "max": 150,
-     "recipes": 56
-    },
-    {
      "name": "Oily Winterborne",
      "rank": 150,
      "max": 150,
      "recipes": 17
+    },
+    {
+     "name": "Magia Musculorum",
+     "rank": 150,
+     "max": 150,
+     "recipes": 56
     },
     {
      "name": "Vasoplegic Doom",
