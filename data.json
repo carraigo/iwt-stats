@@ -1,6 +1,6 @@
 {
- "generated": 1797090939,
- "snapshotAt": 1797090931,
+ "generated": 1797107222,
+ "snapshotAt": 1797107216,
  "guild": "Issues with Tissues",
  "addonVersion": "1.5.2",
  "roster": [
@@ -31,7 +31,7 @@
    "classFile": "WARLOCK",
    "rank": "Officer",
    "rankIndex": 1,
-   "days": 0,
+   "days": 1,
    "main": null
   },
   {
@@ -81,7 +81,7 @@
    "classFile": "DRUID",
    "rank": "Veteran",
    "rankIndex": 2,
-   "days": 1,
+   "days": 0,
    "main": null
   },
   {
@@ -176,7 +176,7 @@
   },
   {
    "name": "Ee Ve",
-   "level": 29,
+   "level": 30,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
@@ -201,7 +201,7 @@
    "classFile": "SHAMAN",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 4,
+   "days": 5,
    "main": null
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "name": "Lumaen Starweaver",
-   "level": 47,
+   "level": 48,
    "class": "Druid",
    "classFile": "DRUID",
    "rank": "Member",
@@ -301,7 +301,7 @@
    "classFile": "HUNTER",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 11,
+   "days": 12,
    "main": null
   },
   {
@@ -336,7 +336,7 @@
   },
   {
    "name": "Oily Starweaver",
-   "level": 47,
+   "level": 48,
    "class": "Shaman",
    "classFile": "SHAMAN",
    "rank": "Member",
@@ -381,7 +381,7 @@
    "classFile": "PRIEST",
    "rank": "Member",
    "rankIndex": 3,
-   "days": 29,
+   "days": 30,
    "main": null
   },
   {
@@ -441,7 +441,7 @@
    "classFile": "WARRIOR",
    "rank": "Initiate",
    "rankIndex": 4,
-   "days": 1,
+   "days": 2,
    "main": "Viking Oil"
   },
   {
@@ -486,7 +486,7 @@
   },
   {
    "name": "Habb Helen",
-   "level": 14,
+   "level": 18,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
@@ -546,7 +546,7 @@
   },
   {
    "name": "Magia Musculorum",
-   "level": 17,
+   "level": 18,
    "class": "Mage",
    "classFile": "MAGE",
    "rank": "Initiate",
@@ -670,17 +670,17 @@
   {
    "name": "Free Melly",
    "hk": 1140,
-   "mobs": 26125
+   "mobs": 26837
   },
   {
    "name": "Pork Likeorc",
-   "hk": 996,
-   "mobs": 15759
+   "hk": 1051,
+   "mobs": 16363
   },
   {
    "name": "Ahyon Totempåle",
    "hk": 746,
-   "mobs": 28062
+   "mobs": 28123
   },
   {
    "name": "Large Joseph",
@@ -705,12 +705,12 @@
   {
    "name": "Aders War",
    "hk": 90,
-   "mobs": 21012
+   "mobs": 21454
   },
   {
    "name": "Drakir Felmaw",
    "hk": 84,
-   "mobs": 14865
+   "mobs": 15109
   },
   {
    "name": "Vatic Cane",
@@ -730,12 +730,12 @@
   {
    "name": "Scvotwo Treant",
    "hk": 56,
-   "mobs": 8379
+   "mobs": 8419
   },
   {
    "name": "Oily Starweaver",
    "hk": 16,
-   "mobs": 8179
+   "mobs": 8461
   },
   {
    "name": "Oil Winterborne",
@@ -750,12 +750,12 @@
   {
    "name": "Viking Oil",
    "hk": 3,
-   "mobs": 3354
+   "mobs": 3392
   },
   {
    "name": "Ashano Julzara",
    "hk": 2,
-   "mobs": 2336
+   "mobs": 2419
   },
   {
    "name": "Big Oily",
@@ -810,7 +810,7 @@
   {
    "name": "Magia Musculorum",
    "hk": 0,
-   "mobs": 793
+   "mobs": 856
   },
   {
    "name": "Nightcrowler Felfury",
@@ -844,18 +844,22 @@
   }
  ],
  "totals": {
-  "hk": 4153,
-  "mobs": 230866,
+  "hk": 4208,
+  "mobs": 233435,
   "chars": 35
  },
  "eliteSoldier": {
   "name": "Free Melly",
   "hk": 1140,
-  "mobs": 26125
+  "mobs": 26837
  },
  "week": {
   "resetAt": 1797404400,
   "top": [
+   {
+    "name": "Pork Likeorc",
+    "gain": 56
+   },
    {
     "name": "Free Melly",
     "gain": 25
@@ -891,10 +895,6 @@
    {
     "name": "Ashano Julzara",
     "gain": 2
-   },
-   {
-    "name": "Oily Starweaver",
-    "gain": 2
    }
   ],
   "count": 11,
@@ -925,7 +925,7 @@
      "name": "Free Melly",
      "rank": 300,
      "max": 300,
-     "recipes": 19
+     "recipes": 20
     },
     {
      "name": "Wongo Wongo",
@@ -951,9 +951,9 @@
    "crafters": [
     {
      "name": "Aders War",
-     "rank": 270,
+     "rank": 300,
      "max": 300,
-     "recipes": 111
+     "recipes": 114
     },
     {
      "name": "Serenia Malcador",
@@ -997,16 +997,16 @@
      "recipes": 86
     },
     {
-     "name": "Vatic Cane",
-     "rank": 225,
-     "max": 225,
-     "recipes": 54
-    },
-    {
      "name": "Ashano Julzara",
      "rank": 225,
      "max": 225,
      "recipes": 44
+    },
+    {
+     "name": "Vatic Cane",
+     "rank": 225,
+     "max": 225,
+     "recipes": 54
     },
     {
      "name": "Oily Winterborne",
